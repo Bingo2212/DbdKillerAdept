@@ -1237,7 +1237,7 @@ const perkData = {
     },
     perk2: {
       name: "Blood Echo",
-      description: `Whenever you hook a Survivor, for ${tiers(20, 25, 30)}s, all injured Survivors:<ul><li>Gain ${colorR("Exhausted")}.</li><li>Gain ${colorR("Hemorrhage")}.</li></ul<`,
+      description: `Whenever you hook a Survivor, for ${tiers(20, 25, 30)}s, all injured Survivors:<ul><li>Gain ${colorR("Exhausted")}.</li><li>Gain ${colorR("Hemorrhage")}.</li></ul>`,
       quote:
         '"Attack an enemy with precision and their allies will feel it."-Renjiro\'s Doctrine 6:3',
     },
@@ -1263,7 +1263,7 @@ const perkData = {
     },
     perk3: {
       name: "Hex: Retribution",
-      description: `When the trial starts, a Dull Totem ignites.<br><br>Whenever a Survivor starts blessing or cleansing a Totem, they gain ${colorR("Oblivious")} for ${tiers(40, 50, 60)}}s.<br><br>Whenever a Hex Toem is blessed or cleansed, you see the Auras of all Survivors for <b>20</b>s.`,
+      description: `When the trial starts, a Dull Totem ignites.<br><br>Whenever a Survivor starts blessing or cleansing a Totem, they gain ${colorR("Oblivious")} for ${tiers(40, 50, 60)}s.<br><br>Whenever a Hex Toem is blessed or cleansed, you see the Auras of all Survivors for <b>20</b>s.`,
       quote: '"Bloody fool, you pulled the trigger on yourself."-Caleb Quinn',
     },
   },
@@ -2022,7 +2022,7 @@ const perkData = {
     },
     perk3: {
       name: "Distortion",
-      description: `When the trial starts, and after being chased for <b>15</b>s, you earn <b>1</b> Token, up to <b>2</b>.<br><br>While not downed, whenever the Killer attempts to see your Aura, spend <b>1</b> Token. Then, for the next ${tiers(8, 10, 12)}s:<ul><li>The Killer cannot see your Aura</li><li>You leave no Scratch Marks.</li></ul>}`,
+      description: `When the trial starts, and after being chased for <b>15</b>s, you earn <b>1</b> Token, up to <b>2</b>.<br><br>While not downed, whenever the Killer attempts to see your Aura, spend <b>1</b> Token. Then, for the next ${tiers(8, 10, 12)}s:<ul><li>The Killer cannot see your Aura</li><li>You leave no Scratch Marks.</li></ul>`,
       quote:
         '"Exploration of Norse mythology: bravery can conceal your flaws, even at your most vulnerable."-Jeff, pencil on toned paper',
     },
@@ -2262,7 +2262,7 @@ const perkData = {
     },
     perk3: {
       name: "Boon: Shadow Step",
-      description: `While next to a Totem, use <b>E</b> to bless it, creating a unique Boon Totem that combines all your Boons.<br>Survivors within the Boon\'s range:<ul><li>Leave no Scratch Marks.</li><li>Their Auras cannot be seen by the Killer.</li></ul>When leaving the range, this ends after ${(2, 3, 4)}s.`,
+      description: `While next to a Totem, use <b>E</b> to bless it, creating a unique Boon Totem that combines all your Boons.<br>Survivors within the Boon\'s range:<ul><li>Leave no Scratch Marks.</li><li>Their Auras cannot be seen by the Killer.</li></ul>When leaving the range, this ends after ${tiers(2, 3, 4)}s.`,
       quote: '"Stick to the shadows and cover your tracks."-Mikaela Reid',
     },
   },
@@ -2443,7 +2443,7 @@ const perkData = {
     },
     perk3: {
       name: "Plot Twist",
-      description: `While injured, crouched and idle, use <b>F</b> to be downed silently.<br><br>While downed this way, once per trial:<ul><liYou make no Grunts of Pain.</li><li>You leave no Pools of Blood.</li><li>You recover <b>25</b>% faster.</li><li>You can fully recover.</li></ul>Whenever you recover this way:<ul><li>You gain <b>50</b> ${colorC("Haste")} for ${tiers(2, 3, 4)}s.</li><li>You are healed instantly.</li></ul>When all Generators are completed, you can use this ability once again.`,
+      description: `While injured, crouched and idle, use <b>F</b> to be downed silently.<br><br>While downed this way, once per trial:<ul><li>You make no Grunts of Pain.</li><li>You leave no Pools of Blood.</li><li>You recover <b>25</b>% faster.</li><li>You can fully recover.</li></ul>Whenever you recover this way:<ul><li>You gain <b>50</b> ${colorC("Haste")} for ${tiers(2, 3, 4)}s.</li><li>You are healed instantly.</li></ul>When all Generators are completed, you can use this ability once again.`,
       quote:
         '"I think you\'ll find this shooting location... captivating."-Pauline Stamper',
     },
@@ -3352,6 +3352,71 @@ function attachPerkTooltip(target, tooltip) {
   });
 }
 
+function buildTeachableTooltip(icon, i) {
+  const tooltip = document.createElement("div");
+  tooltip.className = "perk-tooltip";
+
+  const perkName = document.createElement("h3");
+  perkName.textContent = getPerkName(icon.name, i + 1);
+  tooltip.appendChild(perkName);
+
+  const dividerContainer = document.createElement("div");
+  dividerContainer.className = "divider-container";
+  const divider = document.createElement("div");
+  divider.className = "divider";
+  dividerContainer.appendChild(divider);
+  tooltip.appendChild(dividerContainer);
+
+  const characterInfo = document.createElement("div");
+  characterInfo.className = "character-info";
+  const characterName = document.createElement("div");
+  characterName.className = "character-name";
+  characterName.textContent = icon.name;
+  const rarity = document.createElement("div");
+  rarity.className = "rarity";
+  rarity.textContent = "TEACHABLE";
+  characterInfo.appendChild(characterName);
+  characterInfo.appendChild(rarity);
+  tooltip.appendChild(characterInfo);
+
+  const description = document.createElement("p");
+  description.innerHTML = getPerkDescription(icon.name, i + 1);
+  tooltip.appendChild(description);
+
+  const quoteText = getPerkQuote(icon.name, i + 1);
+  if (quoteText && quoteText.trim() !== '""') {
+    const quote = document.createElement("div");
+    quote.className = "quote";
+    quote.textContent = quoteText;
+    tooltip.appendChild(quote);
+  }
+
+  return tooltip;
+}
+
+function getPerkTooltip(icon, i) {
+  if (!perkTooltips[icon.name]) perkTooltips[icon.name] = [];
+  if (!perkTooltips[icon.name][i]) {
+    const tooltip = buildTeachableTooltip(icon, i);
+    document.body.appendChild(tooltip);
+    perkTooltips[icon.name][i] = tooltip;
+  }
+  return perkTooltips[icon.name][i];
+}
+
+function attachLazyPerkTooltip(target, icon, i) {
+  const onFirstHover = () => {
+    target.removeEventListener("mouseenter", onFirstHover);
+    attachPerkTooltip(target, getPerkTooltip(icon, i));
+    queueMicrotask(() => {
+      if (target.matches(":hover")) {
+        target.dispatchEvent(new MouseEvent("mouseenter"));
+      }
+    });
+  };
+  target.addEventListener("mouseenter", onFirstHover);
+}
+
 let infoModal = null;
 let abilityTooltip = null;
 
@@ -3464,8 +3529,7 @@ function openCharacterInfo(icon, type) {
     perk.appendChild(label);
     perks.appendChild(perk);
 
-    const tooltip = perkTooltips[icon.name]?.[i];
-    if (tooltip) attachPerkTooltip(img, tooltip);
+    attachLazyPerkTooltip(img, icon, i);
   });
 
   modal.classList.add("open");
@@ -3541,13 +3605,6 @@ const genericPerks = [
     src: "https://deadbydaylight.wiki.gg/images/thumb/IconPerks_kindred.png/96px-IconPerks_kindred.png?6c05d2",
     description: `While you are hooked, all Survivors see each others' Auras. While the Killer is within ${tiers(14, 15, 16)}m, all Survivors sees the Killer's Aura.<br><br>While another Survivor is hooked, you see the Auras of other Survivors. While the Killer is within ${tiers(14, 15, 16)}m of the hooked Survivor, you see the Killer's Aura.`,
     quote: `"Be kind to one another. We're all in this together."-Lost Tapes: Sujan`,
-  },
-  {
-    name: "Lightweight",
-    role: "Survivor",
-    src: "https://deadbydaylight.wiki.gg/images/thumb/IconPerks_lightweight.png/96px-IconPerks_lightweight.png?98fd2f",
-    description: `Your Scratch Marks disappear ${tiers(3, 4, 5)}s faster and appear more spread out.`,
-    quote: `"Take it slow, he knows where you've been... just like I've always said: live slow and die old."-Lost Tapes: Dylan`,
   },
   {
     name: "Lightweight",
@@ -3857,9 +3914,9 @@ const searchAliases = {
   "Renato Lyra": ["Tubarao", "Tubarão"],
   "Ellen Ripley": ["Rain Carradine", "William Hudson"],
   "Alan Wake": ["Rose Marigold", "Saga Anderson"],
-  "Aestri Yazar": ["Baermar Uraz"],
+  "The Troupe": ["Aestri Yazar", "Baermar Uraz"],
   "Trevor Belmont": ["Alucard", "Richter Belmont", "Soma Cruz"],
-  "Rich Grimes": ["Glenn Rhee", "Daryl Dixon"],
+  "Rick Grimes": ["Glenn Rhee", "Daryl Dixon"],
   "Michonne Grimes": ["Maggie Rhee"],
   "Dustin Henderson": ["Eddie Munson"],
 
@@ -3936,8 +3993,6 @@ function createIcons(type) {
     const imagesContainer = document.createElement("div");
     imagesContainer.className = "icon-images";
 
-    perkTooltips[icon.name] = [];
-
     if (icon.hoverImages && icon.hoverImages.length === 3) {
       icon.hoverImages.forEach((src, i) => {
         const img = document.createElement("img");
@@ -3949,56 +4004,9 @@ function createIcons(type) {
         wrapper.className =
           "img-wrapper perk-bg" + (i === 2 ? " bottom-img" : "");
         wrapper.appendChild(img);
-
-        const tooltip = document.createElement("div");
-        tooltip.className = "perk-tooltip";
-
-        const perkName = document.createElement("h3");
-        perkName.textContent = getPerkName(icon.name, i + 1);
-        tooltip.appendChild(perkName);
-
-        const dividerContainer = document.createElement("div");
-        dividerContainer.className = "divider-container";
-
-        const divider = document.createElement("div");
-        divider.className = "divider";
-
-        dividerContainer.appendChild(divider);
-        tooltip.appendChild(dividerContainer);
-
-        const characterInfo = document.createElement("div");
-        characterInfo.className = "character-info";
-
-        const characterName = document.createElement("div");
-        characterName.className = "character-name";
-        characterName.textContent = icon.name;
-
-        const rarity = document.createElement("div");
-        rarity.className = "rarity";
-        rarity.textContent = "TEACHABLE";
-
-        characterInfo.appendChild(characterName);
-        characterInfo.appendChild(rarity);
-        tooltip.appendChild(characterInfo);
-
-        const description = document.createElement("p");
-        description.innerHTML = getPerkDescription(icon.name, i + 1);
-        tooltip.appendChild(description);
-
-        const quoteText = getPerkQuote(icon.name, i + 1);
-
-        if (quoteText && quoteText.trim() !== '""') {
-          const quote = document.createElement("div");
-          quote.className = "quote";
-          quote.textContent = quoteText;
-          tooltip.appendChild(quote);
-        }
-
-        document.body.appendChild(tooltip);
-        perkTooltips[icon.name].push(tooltip);
         imagesContainer.appendChild(wrapper);
 
-        attachPerkTooltip(img, tooltip);
+        attachLazyPerkTooltip(img, icon, i);
       });
     }
 
