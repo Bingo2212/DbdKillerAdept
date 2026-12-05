@@ -3811,6 +3811,32 @@ const searchAliases = {
   "The Krasue": ["Burong Sukapat"],
   "The Slasher": ["Jason Voorhees"],
   "The First": ["Henry Creel"],
+
+  /* ---------------------------- Survivor Aliases ---------------------------- */
+
+  "Feng Min": ["2B"],
+  "Nancy Wheeler": ["Robin Buckley"],
+  "Steve Harrington": ["Jonathan Byers"],
+  "Yui Kimura": ["A2"],
+  "Cheryl Mason": [
+    "Cybil Bennett",
+    "Hinako Shimizu",
+    "James Sunderland",
+    "Lisa Garland",
+    "Maria",
+  ],
+  "Jill Valentine": ["Claire Redfield", "Sheva Alomar"],
+  "Leon Scott Kennedy": ["Chris Redfield", "Carlos Oliveira"],
+  "Vittorio Toscano": ["Geralt Of Rivia"],
+  "Renato Lyra": ["Tubarao", "Tubarão"],
+  "Ellen Ripley": ["Rain Carradine", "William Hudson"],
+  "Alan Wake": ["Rose Marigold", "Saga Anderson"],
+  "Aestri Yazar": ["Baermar Uraz"],
+  "Trevor Belmont": ["Alucard", "Richter Belmont", "Soma Cruz"],
+  "Rich Grimes": ["Glenn Rhee", "Daryl Dixon"],
+  "Michonne Grimes": ["Maggie Rhee"],
+  "Dustin Henderson": ["Eddie Munson"],
+
   /* ------------------------------ Perk Aliases ------------------------------ */
 
   "We'll Make It": ["Well Make It"],
