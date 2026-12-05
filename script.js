@@ -2739,6 +2739,24 @@ const perkData = {
         '"That which thine hands deliver shall prosper, for thine hands are guided by faith." (Enlightenments, 2:10)',
     },
   },
+  "Sienna Shaw": {
+    perk1: {
+      name: "Valkyrie\'s Rage",
+      description: `After being chased for ${tiers(40, 35, 30)}s, the next time you Pallet-stun the Killer, they are stunned for <b>75</b>% longer.`,
+      quote: '"I hope that hurt, fucker!" -Sienna Shaw',
+    },
+    perk2: {
+      name: "Shared Trauma",
+      description: `Whenever you take a protection hit, all Survivors within <b>12</b>m recover from ${colorR("Exhausted")} while running for ${tiers(40, 35, 30)}s.<br><br>Within <b>32</b>m, you see the Auras of ${colorR("Exhausted")} Survivor.`,
+      quote: "What? I like her scars. I think they're cool.\" -Gabbie Shaw",
+    },
+    perk3: {
+      name: "Best Gift Ever",
+      description: `At the start of the trial, you earn ${tiers(4, 5, 6)} Tokens.<br><br>The first time you drop an item of each type, spend <b>1</b> Token, then the dropped item is consumed. Then, based on the item\'s type:<ul><li>Flashlight: Whenever you pallet-stun the Killer, they are also blinded for <b>2</b>s.</li><li>Fog Vial: Whenever you fast-vault, for <b>5</b>s, your Scratch Marks disappear <b>50</b>% faster.</li><li>Key: You gain <b>+1</b> rummage on each chest.</li><li>Map: Auras you see for a duration last <b>+1</b>s.</li><li>Medkit: While healing another Survivor, you also gain healing progress at <b>25</b>% speed.</li><li>Toolbox: You see the Auras of the <b>3</b> Generators closest to each other.</li></ul>`,
+      quote:
+        '"If a demon enters this world in the flesh, a counterpoint must be appointed to stop it from becoming too powerful." -Jonathan Shaw',
+    },
+  },
 };
 
 /* -------------------------------------------------------------------------- */
