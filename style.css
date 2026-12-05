@@ -403,7 +403,6 @@ body {
     opacity 0.15s ease,
     visibility 0.15s;
   pointer-events: none;
-  will-change: transform;
   overflow: hidden;
   top: 0;
   left: 0;
@@ -826,8 +825,7 @@ body.info-open {
   align-items: center;
   justify-content: center;
   gap: 12px 24px;
-  background: rgba(26, 26, 26, 0.92);
-  backdrop-filter: blur(8px);
+  background: #1a1a1a;
   border-bottom: 1px solid rgba(255, 255, 255, 0.08);
 }
 
@@ -1590,4 +1588,7 @@ body.filters-away .filter-buttons {
   body.filters-away .filter-buttons {
     transition: none;
   }
+}
+body.tab-switching .icon.checked {
+  animation-play-state: paused;
 }

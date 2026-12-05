@@ -151,6 +151,7 @@
   async function switchTab(tab) {
     if (switching || tab === currentTab) return;
     switching = true;
+    document.body.classList.add("tab-switching");
 
     try {
       const direction = TAB_ORDER[tab] > TAB_ORDER[currentTab] ? 1 : -1;
@@ -158,7 +159,6 @@
       const animate = !reduceMotion.matches;
       const leaving = currentTab === "perks" ? perksWrap : container;
       markActive(tab);
-      document.body.classList.toggle("filters-away", tab === "perks");
 
       let outgoing = null;
       if (animate) {
@@ -204,9 +204,14 @@
         }
       }
 
+      await new Promise((resolve) =>
+        requestAnimationFrame(() => requestAnimationFrame(resolve)),
+      );
+      document.body.classList.toggle("filters-away", tab === "perks");
       update();
     } finally {
       switching = false;
+      setTimeout(() => document.body.classList.remove("tab-switching"), 900);
     }
   }
 
@@ -715,6 +720,12 @@
       window.scrollTo(0, 0);
     }
     update();
+  }
+
+  if ("requestIdleCallback" in window) {
+    requestIdleCallback(() => buildPerks(), { timeout: 3000 });
+  } else {
+    setTimeout(buildPerks, 1500);
   }
 
   update();
