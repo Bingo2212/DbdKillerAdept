@@ -2791,6 +2791,10 @@ function colorY(text) {
   return `<b><span style='color: #FFD500'>${text}</span></b>`;
 }
 
+function colorO(text) {
+  return `<b><span style='color: #ff8800'>${text}</span></b>`;
+}
+
 function tiers(green, blue, purple) {
   return `<b>${colorG(green)}/${colorB(blue)}/${colorP(purple)}</b>`;
 }
@@ -2891,7 +2895,27 @@ function O() {
   );
 }
 
-function statusIcon(iconSrc, label, kind = "buff", timer = false) {
+function H() {
+  return makeIcon(
+    "https://deadbydaylight.wiki.gg/images/thumb/IconStatusEffects_cursed.png/64px-IconStatusEffects_cursed.png?69a5e5",
+    "Hex",
+  );
+}
+
+function B() {
+  return makeIcon(
+    "https://deadbydaylight.wiki.gg/images/thumb/IconStatusEffects_vision.png/64px-IconStatusEffects_vision.png?c2ed7c",
+    "Hex",
+  );
+}
+
+function statusIcon(
+  iconSrc,
+  label,
+  kind = "buff",
+  timer = false,
+  seconds = 10,
+) {
   const kinds = {
     buff: {
       bg: "https://static.wikia.nocookie.net/deadbydaylight_gamepedia_en/images/f/f3/Statuseffect_progressfill_background_buff.png",
@@ -2900,28 +2924,46 @@ function statusIcon(iconSrc, label, kind = "buff", timer = false) {
         "https://static.wikia.nocookie.net/deadbydaylight_gamepedia_en/images/4/49/StatusEffect_arrows01.png",
       flip: true,
     },
-    debuff: { bg: "", fg: "", arrow: "", flip: false },
+    debuff: {
+      bg: "https://static.wikia.nocookie.net/deadbydaylight_gamepedia_en/images/9/97/Statuseffect_progressfill_background_debuff.png",
+      fg: "",
+      arrow:
+        "https://static.wikia.nocookie.net/deadbydaylight_gamepedia_en/images/4/49/StatusEffect_arrows01.png",
+      flip: false,
+    },
   };
   const k = kinds[kind];
   if (!iconSrc || !k) return "";
 
   const img = (cls, src) =>
     src ? `<img class="${cls}" src="${src}" alt="" draggable="false">` : "";
+  const dur = timer ? ` style="--fx-dur:${seconds}s"` : "";
 
   return (
-    `<span class="status-fx ${kind}${timer ? " timer" : ""}" role="img" aria-label="${label}">` +
-    `<span class="fx-ring">${img("fx-bg", k.bg)}${img("fx-fg", k.fg)}${img("fx-icon", iconSrc)}</span>` +
+    `<span class="status-fx ${kind}${timer ? " timer" : ""}"${dur} role="img" aria-label="${label}">` +
+    `<span class="fx-ring">${img("fx-bg", k.bg)}${timer ? img("fx-fg", k.fg) : ""}${img("fx-icon", iconSrc)}</span>` +
     img(k.flip ? "fx-arrow flip" : "fx-arrow", k.arrow) +
     `</span>`
   );
 }
 
-function HasteIcon(timer) {
+function HasteIcon(timer, seconds) {
   return statusIcon(
     "https://deadbydaylight.wiki.gg/images/thumb/IconStatusEffects_haste.png/96px-IconStatusEffects_haste.png?d5ed8d",
     "Haste",
     "buff",
     timer,
+    seconds,
+  );
+}
+
+function ExposedIcon(timer, seconds) {
+  return statusIcon(
+    "https://deadbydaylight.wiki.gg/images/IconStatusEffects_exposed.png?4ce607",
+    "Exposed",
+    "debuff",
+    timer,
+    seconds,
   );
 }
 

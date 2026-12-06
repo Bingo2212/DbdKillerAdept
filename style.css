@@ -1615,5 +1615,5 @@ body.tab-switching .icon.checked {
 .perk-tooltip.visible .status-fx.timer .fx-fg {
   -webkit-mask-image: conic-gradient(#000 var(--fx-p), transparent 0);
   mask-image: conic-gradient(#000 var(--fx-p), transparent 0);
-  animation: fxDrain 10s linear infinite;
+  animation: fxDrain var(--fx-dur, 10s) linear infinite;
 }
