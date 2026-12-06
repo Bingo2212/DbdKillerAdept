@@ -1552,55 +1552,68 @@ body.tab-switching .icon.checked {
   animation-play-state: paused;
 }
 
-.icon > img {
-  transform: scale(1.055);
-  transform-origin: 50% 100%;
+.inline-icon {
+  height: 1.7em;
+  width: auto;
+  margin: -0.4em 0.15em;
+  vertical-align: middle;
 }
 
-/* ------------------------------ tooltip smoke ----------------------------- */
-
-.tooltip-header::before {
-  width: calc(100% + 800px);
+.status-fx {
+  display: inline-flex;
+  align-items: center;
+  height: 2.6em;
+  margin: -0.4em 0.15em;
+  vertical-align: middle;
 }
 
-.tooltip-header::after {
-  width: calc(100% + 500px);
+.fx-ring {
+  position: relative;
+  height: 100%;
+  aspect-ratio: 1;
 }
 
-.perk-tooltip.visible .tooltip-header::before {
-  animation: smokeSlideSlow 90s linear infinite;
+.fx-ring img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
 }
 
-.perk-tooltip.visible .tooltip-header::after {
-  animation: smokeSlideFast 60s linear infinite;
+.fx-ring .fx-icon {
+  inset: 18%;
+  width: 64%;
+  height: 64%;
+  object-fit: contain;
 }
 
-@keyframes smokeSlideSlow {
+.fx-arrow {
+  height: 62%;
+  width: auto;
+  margin-left: -0.05em;
+}
+
+.fx-arrow.flip {
+  transform: rotate(180deg);
+}
+
+@property --fx-p {
+  syntax: "<percentage>";
+  initial-value: 100%;
+  inherits: false;
+}
+
+@keyframes fxDrain {
   from {
-    transform: translateX(-800px);
+    --fx-p: 100%;
   }
   to {
-    transform: translateX(0);
+    --fx-p: 0%;
   }
 }
 
-@keyframes smokeSlideFast {
-  from {
-    transform: translateX(-500px);
-  }
-  to {
-    transform: translateX(0);
-  }
-}
-
-@media (prefers-reduced-motion: reduce) {
-  .perk-tooltip.visible .tooltip-header::before,
-  .perk-tooltip.visible .tooltip-header::after {
-    animation: none;
-  }
-}
-
-.icon::before,
-.icon.checked::after {
-  z-index: 1;
+.perk-tooltip.visible .status-fx.timer .fx-fg {
+  -webkit-mask-image: conic-gradient(#000 var(--fx-p), transparent 0);
+  mask-image: conic-gradient(#000 var(--fx-p), transparent 0);
+  animation: fxDrain 10s linear infinite;
 }
