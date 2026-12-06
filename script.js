@@ -43,7 +43,7 @@ const killerIcons = [
     name: "The Shape",
     src: "https://deadbydaylight.wiki.gg/images/b/b5/K05_TheShape_Portrait.png?f9bf22",
     hoverImages: [
-      "https://deadbydaylight.wiki.gg/images/6/6a/IconPerks_saveTheBestForLast.png?f6b33a",
+      "https://deadbydaylight.wiki.gg/images/IconPerks_saveTheBestForLast_noLicense.png?e62cf0",
       "https://deadbydaylight.wiki.gg/images/4/48/IconPerks_dyingLight.png?2513ea",
       "https://deadbydaylight.wiki.gg/images/1/18/IconPerks_playWithYourFood.png?bfcaf7",
     ],
@@ -223,9 +223,9 @@ const killerIcons = [
     name: "The Cenobite",
     src: "https://deadbydaylight.wiki.gg/images/3/3b/K25_TheCenobite_Portrait.png?6b9046",
     hoverImages: [
-      "https://deadbydaylight.wiki.gg/images/d/d3/IconPerks_deadlock.png?8c19ec",
+      "https://deadbydaylight.wiki.gg/images/IconPerks_NoHoldsBarred.png?fec775",
       "https://deadbydaylight.wiki.gg/images/1/18/IconPerks_hexPlaything.png?59f6fb",
-      "https://deadbydaylight.wiki.gg/images/2/26/IconPerks_scourgeHookGiftOfPain.png?7199eb",
+      "https://deadbydaylight.wiki.gg/images/IconPerks_scourgeHookWeepingWounds.png?e76d2b",
     ],
   },
   {
@@ -304,9 +304,9 @@ const killerIcons = [
     name: "The Good Guy",
     src: "https://deadbydaylight.wiki.gg/images/8/81/K34_TheGoodGuy_Portrait.png?4dc7a9",
     hoverImages: [
-      "https://deadbydaylight.wiki.gg/images/6/64/IconPerks_hexTwoCanPlay.png?2338db",
-      "https://deadbydaylight.wiki.gg/images/b/b3/IconPerks_friendsTilTheEnd.png?652a64",
-      "https://deadbydaylight.wiki.gg/images/1/1c/IconPerks_batteriesIncluded.png?9b8fbc",
+      "https://deadbydaylight.wiki.gg/images/IconPerks_HExEyeForAnEye.png?78d303",
+      "https://deadbydaylight.wiki.gg/images/IconPerks_OneTrackMind.png?acc675",
+      "https://deadbydaylight.wiki.gg/images/IconPerks_GainingSteam.png?e20dca",
     ],
   },
   {
@@ -464,7 +464,7 @@ const survivorIcons = [
     name: "Laurie Strode",
     src: "https://deadbydaylight.wiki.gg/images/0/04/S06_LaurieStrode_Portrait.png?cb4f55",
     hoverImages: [
-      "https://deadbydaylight.wiki.gg/images/8/8e/IconPerks_soleSurvivor.png?f0b7d4",
+      "https://deadbydaylight.wiki.gg/images/IconPerks_soleSurvivor_noLicense.png?801a0f",
       "https://deadbydaylight.wiki.gg/images/e/ee/IconPerks_decisiveStrike.png?55fc96",
       "https://deadbydaylight.wiki.gg/images/2/2b/IconPerks_objectOfObsession.png?3b2c26",
     ],
@@ -995,17 +995,17 @@ const perkData = {
   },
   "The Shape": {
     perk1: {
-      name: "Save The Best For Last",
+      name: "Keep Them Waiting (Save The Best For Last)",
       description: `Whenever you damage a Survivor who is not the Obsession with a basic-attack, you earn <b>1</b> Token, up to <b>${colorG("6")}/${colorB("7")}/${colorP("8")}</b>.<br><br>For each Token, your successful basic-attack cooldown is <b>5</b>% shorter.<br><br>Whenever the Obsession takes damage, lose <b>2</b> Tokens.<br><br>While the Obsession is dead, you cannot earn Tokens`,
       quote: '"Death has come to your little town, sheriff."-Dr. Sam Loomis',
     },
     perk2: {
-      name: "Dying Light",
+      name: "Cull The Weak (Dying Light)",
       description: `Whenever you hook a Survivor that is not the Obsession, earn <b>1</b> token.<br><br>While the Obsession is alive, for each Token:<ul><li>Other Survivors heal <b>${colorG("2")}/${colorB("2.5")}/${colorP("3")}</b>% slower.</li><li>Other Survivors repair <b>${colorG("2")}/${colorB("2.5")}/${colorP("3")}</b>% slower.</li><li>Other Survivors sabotage Hooks <b>${colorG("2")}/${colorB("2.5")}/${colorP("3")}</b>% slower.</li></ul>The Obsession:<ul><li>Heals other Survivors <b>33</b>% faster.</li><li>Unhooks other Survivors <b>33</b>% faster.</li></ul>`,
       quote: '"This isn\'t a man..."-Dr. Sam Loomis',
     },
     perk3: {
-      name: "Play With Your Food",
+      name: "See How They Run (Play With Your Food)",
       description: `Whenever you stop chasing the Obsession, you earn <b>1</b> Token, up to <b>3</b>. Cooldown: <b>10</b>s.<br><br>For each Token, gain <b>${colorG("3")}/${colorB("4")}/${colorP("5")}</b>% <b>${colorC("Haste")}</b>.<br><br>Whenever you attack, lose <b>1</b> Token.`,
       quote:
         "\"You've fooled them, haven't you Michael? But not me.\"-Dr. Sam Loomis",
@@ -1358,17 +1358,17 @@ const perkData = {
   },
   "The Cenobite": {
     perk1: {
-      name: "Deadlock",
+      name: "No Holds Barred (Deadlock)",
       description: `Whenever a Generator is completed, the Generator with the most progress is blocked for ${tiers(15, 20, 25)}s.`,
       quote: '""',
     },
     perk2: {
-      name: "Hex: Plaything",
+      name: "Hex: Fortune\'s Fool (Hex: Plaything)",
       description: `The first time you hook each Survivor, they are hexed and a Dull Totem ignites.<br><br>For <b>90</b>s, the Hex Totem is blocked to other Survivors.<br><br>The hexed Survivors:<ul><li>Gain ${colorR("Oblivious")}.</li><li>Within ${tiers(24, 20, 16)}m of the Hex Totem, they see its Aura.</li></ul>`,
       quote: '""',
     },
     perk3: {
-      name: "Scourge Hook: Gift Of Pain",
+      name: "Scourge Hook: Weeping Wounds (Scourge Hook: Gift Of Pain)",
       description: `When the trial starts, 4 random Hooks become Scourge Hooks.<br><br>Whenever a Survivor is unhooked from a Scourge Hook:<ul><li>They gain ${colorR("Hemorrhage")} for <b>90</b>s.</li><li>They gain ${colorR("Mangled")} for <b>90</b>s.</li><li>When they are healed, until they take damage, they heal and repair ${tiers(10, 13, 16)}% slower.</li></ul>`,
       quote: '""',
     },
@@ -1521,18 +1521,18 @@ const perkData = {
   },
   "The Good Guy": {
     perk1: {
-      name: "Hex: Two Can Play",
+      name: "Hex: Eye For An Eye (Hex: Two Can Play)",
       description: `While this Hex is dull, each time you are blinded or stunned by a Survivor ${tiers(4, 3, 2)} times, a Dull Totem ignites.<br><br>Whenever you are blinded or stunned by a Survivor you are not carrying, they are blinded for <b>1.5</b>s.`,
       quote: '"From now on, no more Mr. Good Guy."-Chucky',
     },
     perk2: {
-      name: "Friends \'Til The End",
+      name: "One-Track Mind (Friends \'Til The End)",
       description: `Whenever you Hook a Survivor that is not the Obsession:<ul><li>The Obsession gains ${colorR("Exposed")} for <b>20</b>s.</li><li>You see the Obsession\'s Aura for ${tiers(6, 8, 10)}s.</li></ul>Whenever you Hook the Obsession, another Survivor:<ul><li>Screams, then you are alerted.</li><li>Becomes the Obsession.</li></ul>`,
       quote:
         '"I got some fresh meat lined up, and I\'m not gonna let you spoil it, not this time!"-Chucky',
     },
     perk3: {
-      name: "Batteries Included",
+      name: "Gaining Steam (Batteries Included)",
       description: `Within <b>16</b>m of a completed Generator, you gain <b>5</b>% ${colorC("Haste")}. When you leave the range, this ends after ${tiers(1, 3, 5)}s.`,
       quote: '"Surprise! Did you miss me, Andy?"-Chucky',
     },
@@ -1839,17 +1839,17 @@ const perkData = {
   },
   "Laurie Strode": {
     perk1: {
-      name: "Sole Survivor",
+      name: "Down to the Last (Sole Survivor)",
       description: `Whenever you are hooked or complete a Generator, you earn <b>1</b> Token, up to <b>6</b>.<br><br>For each Token, other Survivors open Exit Gates <b>10</b>% faster.<br><br>When you are the last Survivor, if you have at least <b>3</b> Tokens:<ul><li>You can unlock the Hatch.</li><li>For each Token, the Killer cannot see your Aura for ${tiers(6, 8, 10)}s.</li></ul>`,
       quote: 'It was the boogeyman."-Laurie Strode',
     },
     perk2: {
-      name: "Decisive Strike",
+      name: "Will to Live (Decisive Strike)",
       description: `Until all Generators are completed, whenever you are unhooked, for the next ${tiers(40, 50, 60)}s: when the Killer picks you up, once per trial, hit a Special Skill check:<ul><li>Stun the Killer for <b>4</b>s.</li><li>Become the Obsession.</li></ul>This is disabled by conspicuous actions. At the start of the trial, you are more likely to be the Obsession.`,
       quote: '"There is nothing to be scared of."-Laurie Strode',
     },
     perk3: {
-      name: "Object of Obsession",
+      name: "Bound by Obsession (Object of Obsession)",
       description: `While you are the Obsession, every <b>30</b>s, the Killer sees your Aura for <b>4</b>s.<br><br>While the Killer sees your Aura:<ul><li>You see their Aura.</li><li>You bless and cleanse Totems ${tiers(8, 9, 10)}% faster.</li><li>You heal ${tiers(8, 9, 10)}% faster.</li><li>You repair ${tiers(8, 9, 10)} faster.</li></ul>When the trial starts, you are more likely to be the Obsession.`,
       quote: '"He was watching me!"-Laurie Strode',
     },
