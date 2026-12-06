@@ -940,7 +940,7 @@ const perkData = {
       name: "Bloodhound",
       description: `Pools of Blood are brighter and last <b>${colorG("2")}/${colorB("3")}/${colorP("4")}</b>s longer.`,
       quote:
-        '"Pebbles shimmering in the moonlight; mz life drips down a trail so easy to follow.',
+        '"Pebbles shimmering in the moonlight; my life drips down a trail so easy to follow.',
     },
     perk2: {
       name: "Predator",
@@ -2783,12 +2783,139 @@ function colorR(text) {
   return `<span style='color: #FF4500'>${text}</span>`;
 }
 
-function tiers(green, blue, purple) {
-  return `<b>${colorG(green)}/${colorB(blue)}/${colorP(purple)}</b>`;
+function colorBR(text) {
+  return `<span style='color: #ff2e2e'>${text}</span>`;
 }
 
 function colorY(text) {
   return `<b><span style='color: #FFD500'>${text}</span></b>`;
+}
+
+function tiers(green, blue, purple) {
+  return `<b>${colorG(green)}/${colorB(blue)}/${colorP(purple)}</b>`;
+}
+
+function makeIcon(src, label) {
+  if (!src) return "";
+  return `<img class="inline-icon" src="${src}" alt="${label}" draggable="false">`;
+}
+
+function Gen() {
+  return makeIcon(
+    "https://deadbydaylight.wiki.gg/images/thumb/IconHelpLoading_generators.png/64px-IconHelpLoading_generators.png?5c9a61",
+    "Generator",
+  );
+}
+
+function P() {
+  return makeIcon(
+    "https://deadbydaylight.wiki.gg/images/thumb/IconHelp_pullDown.png/64px-IconHelp_pullDown.png?86588f",
+    "Pallet",
+  );
+}
+
+function BW() {
+  return makeIcon(
+    "https://deadbydaylight.wiki.gg/images/thumb/IconHelp_breakableWall.png/64px-IconHelp_breakableWall.png?73edc6",
+    "Breakable Wall",
+  );
+}
+
+function POB() {
+  return makeIcon(
+    "https://deadbydaylight.wiki.gg/images/thumb/IconStatusEffects_bleeding.png/64px-IconStatusEffects_bleeding.png?b9c9ff",
+    "Pools of Blood",
+  );
+}
+
+function TR() {
+  return makeIcon(
+    "https://deadbydaylight.wiki.gg/images/IconHelp_terrorRadius.png?ae444b",
+    "Terror Radius",
+  );
+}
+
+function SC() {
+  return makeIcon(
+    "https://deadbydaylight.wiki.gg/images/thumb/IconHelp_skillChecks.png/64px-IconHelp_skillChecks.png?519b36",
+    "Skill Check",
+  );
+}
+
+function A() {
+  return makeIcon(
+    "https://deadbydaylight.wiki.gg/images/thumb/IconHelp_auras.png/64px-IconHelp_auras.png?8b3acd",
+    "Skill Check",
+  );
+}
+
+function FL() {
+  return makeIcon(
+    "https://deadbydaylight.wiki.gg/images/thumb/IconItems_flashlight.png/64px-IconItems_flashlight.png?9d0a80",
+    "Flashlight",
+  );
+}
+
+function FC() {
+  return makeIcon(
+    "https://deadbydaylight.wiki.gg/images/thumb/IconItems_chineseFirecracker.png/64px-IconItems_chineseFirecracker.png?622685",
+    "Firecracker",
+  );
+}
+
+function FB() {
+  return makeIcon(
+    "https://deadbydaylight.wiki.gg/images/IconItems_flashGrenade.png?1e2548",
+    "Flashbang",
+  );
+}
+
+function BM() {
+  return makeIcon(
+    "https://deadbydaylight.wiki.gg/images/thumb/IconPerks_blastMine.png/64px-IconPerks_blastMine.png?b1a23e",
+    "Blast Mine",
+  );
+}
+
+function U() {
+  return makeIcon(
+    "https://deadbydaylight.wiki.gg/images/thumb/IconStatusEffects_undetectable.png/64px-IconStatusEffects_undetectable.png?33ef95",
+    "Blast Mine",
+  );
+}
+
+function statusIcon(iconSrc, label, kind = "buff", timer = false) {
+  const kinds = {
+    buff: {
+      bg: "https://static.wikia.nocookie.net/deadbydaylight_gamepedia_en/images/f/f3/Statuseffect_progressfill_background_buff.png",
+      fg: "https://static.wikia.nocookie.net/deadbydaylight_gamepedia_en/images/6/6e/Statuseffect_progressfill_thick_buff.png",
+      arrow:
+        "https://static.wikia.nocookie.net/deadbydaylight_gamepedia_en/images/4/49/StatusEffect_arrows01.png",
+      flip: true,
+    },
+    debuff: { bg: "", fg: "", arrow: "", flip: false },
+  };
+  const k = kinds[kind];
+  if (!iconSrc || !k) return "";
+
+  const img = (cls, src) =>
+    src ? `<img class="${cls}" src="${src}" alt="" draggable="false">` : "";
+
+  return (
+    `<span class="status-fx ${kind}${timer ? " timer" : ""}" role="img" aria-label="${label}">` +
+    `<span class="fx-ring">${img("fx-bg", k.bg)}${img("fx-fg", k.fg)}${img("fx-icon", iconSrc)}</span>` +
+    img(k.flip ? "fx-arrow flip" : "fx-arrow", k.arrow) +
+    `</span>`
+  );
+}
+
+function HasteIcon(timer) {
+  return statusIcon(
+    "https://deadbydaylight.wiki.gg/images/thumb/IconStatusEffects_haste.png/96px-IconStatusEffects_haste.png?d5ed8d",
+    "Haste",
+    "buff",
+    timer,
+  );
 }
 
 function getPerkName(iconName, perkNumber) {
