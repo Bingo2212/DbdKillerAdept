@@ -2884,6 +2884,13 @@ function U() {
   );
 }
 
+function O() {
+  return makeIcon(
+    "https://deadbydaylight.wiki.gg/images/thumb/IconHelp_obsession.png/64px-IconHelp_obsession.png?7c3638",
+    "Obsession",
+  );
+}
+
 function statusIcon(iconSrc, label, kind = "buff", timer = false) {
   const kinds = {
     buff: {
