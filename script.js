@@ -2787,6 +2787,10 @@ function tiers(green, blue, purple) {
   return `<b>${colorG(green)}/${colorB(blue)}/${colorP(purple)}</b>`;
 }
 
+function colorY(text) {
+  return `<b><span style='color: #FFD500'>${text}</span></b>`;
+}
+
 function getPerkName(iconName, perkNumber) {
   const killerData = perkData[iconName];
   if (!killerData) return "Perk Name";
@@ -3327,6 +3331,7 @@ const perkTooltips = {};
 
 function attachPerkTooltip(target, tooltip) {
   target.addEventListener("mouseenter", () => {
+    if (tooltip._refresh) tooltip._refresh();
     const rect = target.getBoundingClientRect();
 
     tooltip.style.left = rect.right + 10 + "px";
@@ -3380,7 +3385,15 @@ function buildTeachableTooltip(icon, i) {
   tooltip.appendChild(characterInfo);
 
   const description = document.createElement("p");
-  description.innerHTML = getPerkDescription(icon.name, i + 1);
+  const renderDescription = () => {
+    const ingame = getPerkDescription(icon.name, i + 1);
+    description.innerHTML =
+      typeof pickPerkDescription === "function"
+        ? pickPerkDescription(getPerkName(icon.name, i + 1), ingame)
+        : ingame;
+  };
+  renderDescription();
+  tooltip._refresh = renderDescription;
   tooltip.appendChild(description);
 
   const quoteText = getPerkQuote(icon.name, i + 1);

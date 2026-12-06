@@ -513,7 +513,10 @@
     tooltip.appendChild(info);
 
     const description = document.createElement("p");
-    description.innerHTML = perk.description;
+    description.innerHTML = descFor(perk);
+    tooltip._refresh = () => {
+      description.innerHTML = descFor(perk);
+    };
     tooltip.appendChild(description);
 
     if (perk.quote) {
@@ -567,6 +570,50 @@
     );
     return list;
   }
+
+  const descFor = (perk) =>
+    typeof pickPerkDescription === "function"
+      ? pickPerkDescription(perk.name, perk.description)
+      : perk.description;
+
+  const searchText = (perk, box) =>
+    plain(
+      `${perk.name} ${aliasText(perk.name)} ${perk.owner} ${aliasText(perk.owner)} ${box.textContent}`,
+    );
+
+  function extractEffects(box) {
+    const effects = new Set();
+    box.querySelectorAll("span").forEach((span) => {
+      const word = span.textContent
+        .trim()
+        .replace(/[.,;:]+$/, "")
+        .toLowerCase();
+      const key = EFFECT_ALIASES[word] || word;
+      if (effectInfo.has(key)) effects.add(key);
+    });
+    return effects;
+  }
+
+  function refreshDescriptions() {
+    if (!perkNodes) return;
+    const measure = document.createElement("div");
+    Object.keys(effectCounts).forEach((key) => delete effectCounts[key]);
+    perkNodes.forEach((node) => {
+      if (node.kind !== "perk") return;
+      const html = descFor(node.perk);
+      node.descEl.innerHTML = html;
+      measure.innerHTML = html;
+      node.effects = extractEffects(measure);
+      node.effects.forEach((key) => {
+        effectCounts[key] = (effectCounts[key] || 0) + 1;
+      });
+      node.text = searchText(node.perk, measure);
+    });
+    updateEffectCounts();
+    filterPerks();
+  }
+
+  window.addEventListener("perkdescmodechange", refreshDescriptions);
 
   function buildPerks() {
     if (perkNodes || typeof killerIcons === "undefined") return;
@@ -626,7 +673,7 @@
 
       const description = document.createElement("div");
       description.className = "perk-card-desc";
-      description.innerHTML = perk.description;
+      description.innerHTML = descFor(perk);
 
       body.append(name, owner, description);
 
@@ -640,26 +687,18 @@
       card.append(wrapper, body);
       perksList.appendChild(card);
 
-      measure.innerHTML = perk.description;
-      const effects = new Set();
-      measure.querySelectorAll("span").forEach((span) => {
-        const word = span.textContent
-          .trim()
-          .replace(/[.,;:]+$/, "")
-          .toLowerCase();
-        const key = EFFECT_ALIASES[word] || word;
-        if (effectInfo.has(key)) effects.add(key);
-      });
+      measure.innerHTML = descFor(perk);
+      const effects = extractEffects(measure);
       effects.forEach((key) => {
         effectCounts[key] = (effectCounts[key] || 0) + 1;
       });
       perkNodes.push({
         kind: "perk",
         el: card,
+        perk,
+        descEl: description,
         effects,
-        text: plain(
-          `${perk.name} ${aliasText(perk.name)} ${perk.owner} ${aliasText(perk.owner)} ${measure.textContent}`,
-        ),
+        text: searchText(perk, measure),
       });
     });
     updateEffectCounts();
