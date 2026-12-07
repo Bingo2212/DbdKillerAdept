@@ -1593,6 +1593,11 @@ body.tab-switching .icon.checked {
   animation-play-state: paused;
 }
 
+.icon > img {
+  transform: scale(1.055);
+  transform-origin: 50% 100%;
+}
+
 .inline-icon {
   height: 1.7em;
   width: auto;
