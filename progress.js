@@ -239,12 +239,7 @@
   noResults.insertAdjacentElement("afterend", perksWrap);
 
   const STATUS_EFFECTS = [
-    [
-      "haste",
-      "Haste",
-      "pos",
-      "images/status/fulliconstatuseffects_haste.png",
-    ],
+    ["haste", "Haste", "pos", "images/status/fulliconstatuseffects_haste.png"],
     [
       "undetectable",
       "Undetectable",
@@ -720,12 +715,6 @@
       window.scrollTo(0, 0);
     }
     update();
-  }
-
-  if ("requestIdleCallback" in window) {
-    requestIdleCallback(() => buildPerks(), { timeout: 3000 });
-  } else {
-    setTimeout(buildPerks, 1500);
   }
 
   update();

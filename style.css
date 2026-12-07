@@ -191,6 +191,9 @@ body {
       )
       border-box;
   box-shadow: 0 0 14px rgba(245, 197, 66, 0.3);
+}
+
+.icon.checked:hover {
   animation: adeptSpin 5s linear infinite;
 }
 
@@ -755,14 +758,6 @@ body.info-open {
   object-fit: contain;
 }
 
-.info-modal.open .perk-bg::before {
-  animation: perkColorCycle 3s steps(1, end) infinite;
-}
-
-.info-modal.open .perk-bg::after {
-  animation: perkTierCycle 3s steps(1, end) infinite;
-}
-
 .info-section h3 {
   margin: 0 0 8px;
   font-size: 14px;
@@ -986,14 +981,6 @@ body.perks-mode .perks-wrap {
 
 .perk-card .perk-bg::after {
   background-image: var(--perk-t3);
-}
-
-.perk-card:hover .perk-bg::before {
-  animation: perkColorCycle 3s steps(1, end) infinite;
-}
-
-.perk-card:hover .perk-bg::after {
-  animation: perkTierCycle 3s steps(1, end) infinite;
 }
 
 .perk-card-body {
