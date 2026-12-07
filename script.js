@@ -2805,108 +2805,63 @@ function makeIcon(src, label) {
 }
 
 function Gen() {
-  return makeIcon(
-    "https://deadbydaylight.wiki.gg/images/thumb/IconHelpLoading_generators.png/64px-IconHelpLoading_generators.png?5c9a61",
-    "Generator",
-  );
+  return makeIcon("images/icons/generatorIcon.png", "Generator");
 }
 
 function P() {
-  return makeIcon(
-    "https://deadbydaylight.wiki.gg/images/thumb/IconHelp_pullDown.png/64px-IconHelp_pullDown.png?86588f",
-    "Pallet",
-  );
+  return makeIcon("images/icons/palletIcon.png", "Pallet");
 }
 
 function BW() {
-  return makeIcon(
-    "https://deadbydaylight.wiki.gg/images/thumb/IconHelp_breakableWall.png/64px-IconHelp_breakableWall.png?73edc6",
-    "Breakable Wall",
-  );
+  return makeIcon("images/icons/bWallIcon.png", "Breakable Wall");
 }
 
 function POB() {
-  return makeIcon(
-    "https://deadbydaylight.wiki.gg/images/thumb/IconStatusEffects_bleeding.png/64px-IconStatusEffects_bleeding.png?b9c9ff",
-    "Pools of Blood",
-  );
+  return makeIcon("images/icons/pobIcon.png", "Pools of Blood");
 }
 
 function TR() {
-  return makeIcon(
-    "https://deadbydaylight.wiki.gg/images/IconHelp_terrorRadius.png?ae444b",
-    "Terror Radius",
-  );
+  return makeIcon("images/icons/trIcon.png", "Terror Radius");
 }
 
 function SC() {
-  return makeIcon(
-    "https://deadbydaylight.wiki.gg/images/thumb/IconHelp_skillChecks.png/64px-IconHelp_skillChecks.png?519b36",
-    "Skill Check",
-  );
+  return makeIcon("images/icons/scIcon.png", "Skill Check");
 }
 
 function A() {
-  return makeIcon(
-    "https://deadbydaylight.wiki.gg/images/thumb/IconHelp_auras.png/64px-IconHelp_auras.png?8b3acd",
-    "Skill Check",
-  );
+  return makeIcon("images/icons/auraIcon.png", "Aura");
 }
 
 function FL() {
-  return makeIcon(
-    "https://deadbydaylight.wiki.gg/images/thumb/IconItems_flashlight.png/64px-IconItems_flashlight.png?9d0a80",
-    "Flashlight",
-  );
+  return makeIcon("images/icons/flIcon.png", "Flashlight");
 }
 
 function FC() {
-  return makeIcon(
-    "https://deadbydaylight.wiki.gg/images/thumb/IconItems_chineseFirecracker.png/64px-IconItems_chineseFirecracker.png?622685",
-    "Firecracker",
-  );
+  return makeIcon("images/icons/fcIcon.png", "Firecracker");
 }
 
 function FB() {
-  return makeIcon(
-    "https://deadbydaylight.wiki.gg/images/IconItems_flashGrenade.png?1e2548",
-    "Flashbang",
-  );
+  return makeIcon("images/icons/fbIcon.png", "Flashbang");
 }
 
 function BM() {
-  return makeIcon(
-    "https://deadbydaylight.wiki.gg/images/thumb/IconPerks_blastMine.png/64px-IconPerks_blastMine.png?b1a23e",
-    "Blast Mine",
-  );
+  return makeIcon("images/icons/bmIcon.png", "Blast Mine");
 }
 
 function U() {
-  return makeIcon(
-    "https://deadbydaylight.wiki.gg/images/thumb/IconStatusEffects_undetectable.png/64px-IconStatusEffects_undetectable.png?33ef95",
-    "Blast Mine",
-  );
+  return makeIcon("images/icons/uIcon.png", "Undetectable");
 }
 
 function O() {
-  return makeIcon(
-    "https://deadbydaylight.wiki.gg/images/thumb/IconHelp_obsession.png/64px-IconHelp_obsession.png?7c3638",
-    "Obsession",
-  );
+  return makeIcon("images/icons/oIcon.png", "Obsession");
 }
 
 function H() {
-  return makeIcon(
-    "https://deadbydaylight.wiki.gg/images/thumb/IconStatusEffects_cursed.png/64px-IconStatusEffects_cursed.png?69a5e5",
-    "Hex",
-  );
+  return makeIcon("images/icons/hIcon.png", "Hex");
 }
 
 function B() {
-  return makeIcon(
-    "https://deadbydaylight.wiki.gg/images/thumb/IconStatusEffects_vision.png/64px-IconStatusEffects_vision.png?c2ed7c",
-    "Blindness",
-  );
+  return makeIcon("images/icons/bIcon.png", "Blindness");
 }
 
 function statusIcon(
@@ -2918,17 +2873,15 @@ function statusIcon(
 ) {
   const kinds = {
     buff: {
-      bg: "https://static.wikia.nocookie.net/deadbydaylight_gamepedia_en/images/f/f3/Statuseffect_progressfill_background_buff.png",
-      fg: "https://static.wikia.nocookie.net/deadbydaylight_gamepedia_en/images/6/6e/Statuseffect_progressfill_thick_buff.png",
-      arrow:
-        "https://static.wikia.nocookie.net/deadbydaylight_gamepedia_en/images/4/49/StatusEffect_arrows01.png",
+      bg: "images/icons/buffBgIcon.png",
+      fg: "images/icons/buffFgIcon.png",
+      arrow: "images/icons/arrowIcon.png",
       flip: true,
     },
     debuff: {
-      bg: "https://static.wikia.nocookie.net/deadbydaylight_gamepedia_en/images/9/97/Statuseffect_progressfill_background_debuff.png",
+      bg: "images/icons/debuffBgIcon.png",
       fg: "",
-      arrow:
-        "https://static.wikia.nocookie.net/deadbydaylight_gamepedia_en/images/4/49/StatusEffect_arrows01.png",
+      arrow: "images/icons/arrowIcon.png",
       flip: false,
     },
   };
@@ -2949,7 +2902,7 @@ function statusIcon(
 
 function HasteIcon(timer, seconds) {
   return statusIcon(
-    "https://deadbydaylight.wiki.gg/images/thumb/IconStatusEffects_haste.png/96px-IconStatusEffects_haste.png?d5ed8d",
+    "images/icons/hasteIcon.png",
     "Haste",
     "buff",
     timer,
@@ -2959,7 +2912,7 @@ function HasteIcon(timer, seconds) {
 
 function ExposedIcon(timer, seconds) {
   return statusIcon(
-    "https://deadbydaylight.wiki.gg/images/IconStatusEffects_exposed.png?4ce607",
+    "images/icons/exposedIcon.png",
     "Exposed",
     "debuff",
     timer,
