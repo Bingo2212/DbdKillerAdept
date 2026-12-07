@@ -2905,7 +2905,7 @@ function H() {
 function B() {
   return makeIcon(
     "https://deadbydaylight.wiki.gg/images/thumb/IconStatusEffects_vision.png/64px-IconStatusEffects_vision.png?c2ed7c",
-    "Hex",
+    "Blindness",
   );
 }
 
