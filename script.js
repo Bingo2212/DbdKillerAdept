@@ -1048,7 +1048,7 @@ const perkData = {
   },
   "The Cannibal": {
     perk1: {
-      name: "Barbecue & Chili",
+      name: "Barbecue & Chilli",
       description: `Whenever you hook a Survivor, for <b>5</b>s, you see the Auras of all Survivors who are at least ${tiers(60, 50, 40)}m away from the hooked Survivor.`,
       quote:
         "\"I just can't take no pleasure in killing. There's just some things you gotta do. Don't mean you have to like it.\"-Drayton Sawyer",
@@ -2868,6 +2868,10 @@ function Basement() {
   return makeIcon("images/icons/basementIcon.png", "Item");
 }
 
+function Entity() {
+  return makeIcon("images/icons/entityIcon.png", "Item");
+}
+
 function statusIcon(
   iconSrc,
   label,
@@ -2948,6 +2952,16 @@ function ExhaustedIcon(timer, seconds) {
   return statusIcon(
     "images/icons/exhaustedIcon.png",
     "Exhausted",
+    "debuff",
+    timer,
+    seconds,
+  );
+}
+
+function HinderedIcon(timer, seconds) {
+  return statusIcon(
+    "images/icons/hinderedIcon.png",
+    "Hindered",
     "debuff",
     timer,
     seconds,
