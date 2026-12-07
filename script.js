@@ -2848,10 +2848,6 @@ function BM() {
   return makeIcon("images/icons/bmIcon.png", "Blast Mine");
 }
 
-function U() {
-  return makeIcon("images/icons/uIcon.png", "Undetectable");
-}
-
 function O() {
   return makeIcon("images/icons/oIcon.png", "Obsession");
 }
@@ -2866,6 +2862,10 @@ function B() {
 
 function I() {
   return makeIcon("images/icons/itemIcon.png", "Item");
+}
+
+function Basement() {
+  return makeIcon("images/icons/basementIcon.png", "Item");
 }
 
 function statusIcon(
@@ -2908,6 +2908,26 @@ function HasteIcon(timer, seconds) {
   return statusIcon(
     "images/icons/hasteIcon.png",
     "Haste",
+    "buff",
+    timer,
+    seconds,
+  );
+}
+
+function BloodlustIcon(timer, seconds) {
+  return statusIcon(
+    "images/icons/bloodlIcon.png",
+    "Bloodlust",
+    "buff",
+    timer,
+    seconds,
+  );
+}
+
+function UndetectableIcon(timer, seconds) {
+  return statusIcon(
+    "images/icons/uIcon.png",
+    "Undetectable",
     "buff",
     timer,
     seconds,
