@@ -157,7 +157,6 @@
   text-transform: uppercase;
   border-style: solid;
   border-width: 0 0 2px;
-  border-image: linear-gradient(90deg, #c0392b, #f5c542, #2e8b57) 1;
 }
 
 .xmas-picture {
