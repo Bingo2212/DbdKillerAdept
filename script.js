@@ -2864,6 +2864,10 @@ function B() {
   return makeIcon("images/icons/bIcon.png", "Blindness");
 }
 
+function I() {
+  return makeIcon("images/icons/itemIcon.png", "Item");
+}
+
 function statusIcon(
   iconSrc,
   label,
@@ -2880,7 +2884,7 @@ function statusIcon(
     },
     debuff: {
       bg: "images/icons/debuffBgIcon.png",
-      fg: "",
+      fg: "images/icons/debuffFgIcon.png",
       arrow: "images/icons/arrowIcon.png",
       flip: false,
     },
@@ -2914,6 +2918,16 @@ function ExposedIcon(timer, seconds) {
   return statusIcon(
     "images/icons/exposedIcon.png",
     "Exposed",
+    "debuff",
+    timer,
+    seconds,
+  );
+}
+
+function ExhaustedIcon(timer, seconds) {
+  return statusIcon(
+    "images/icons/exhaustedIcon.png",
+    "Exhausted",
     "debuff",
     timer,
     seconds,
