@@ -1,8 +1,8 @@
 (function () {
   const XMAS = {
-    title: "Merry Christmas",
+    title: "Merry Christmas!",
 
-    image: "Event/eventMain.png",
+    image: "images/misc/eventMain.png",
     imageAlt: "",
     text: `
       <b>BHVR is blessing us again!</b>
@@ -16,19 +16,28 @@
 
   /* ------------------------------- currencies ------------------------------- */
 
-  function makeIcon(src, label) {
-    if (src) new Image().src = src;
-    return function () {
-      if (!src) return "";
-      return `<img class="inline-icon" src="${src}" alt="${label}" draggable="false">`;
-    };
+  function eventIcon(src, label) {
+    return `<img class="inline-icon" src="${src}" alt="${label}" draggable="false">`;
   }
 
-  const AC = makeIcon("Event/Images/auricCells.png");
-  const BP = makeIcon("Event/Images/bloodPoints.png");
-  const IS = makeIcon("Event/Images/iridescentShards.png");
-  const RF = makeIcon("Event/Images/riftFragments.png");
-  const Event_FT = makeIcon("Event/Images/frostyTrinkets.png");
+  function AC() {
+    return eventIcon("images/currencies/auricCells.png", "Auric Cells");
+  }
+  function BP() {
+    return eventIcon("images/currencies/bloodPoints.png", "Bloodpoints");
+  }
+  function IS() {
+    return eventIcon(
+      "images/currencies/iridescentShards.png",
+      "Iridescent Shards",
+    );
+  }
+  function RF() {
+    return eventIcon("images/currencies/riftFragments.png", "Rift Fragments");
+  }
+  function Event_FT() {
+    return eventIcon("images/currencies/frostyTrinkets.png", "Frosty Trinkets");
+  }
 
   /* ------------------------------- snowflake ------------------------------ */
 

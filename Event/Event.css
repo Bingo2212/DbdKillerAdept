@@ -270,3 +270,7 @@
     transition: none;
   }
 }
+
+.xmas-text .inline-icon {
+  height: 1.5em;
+}
