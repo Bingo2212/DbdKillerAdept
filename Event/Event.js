@@ -7,12 +7,28 @@
     text: `
       <b>BHVR is blessing us again!</b>
       If you <i>log-in and claim the log-in reward every day</i>, you can get:
-      - 2,150,000 Bloodpoints
-      - 600 Rift Fragments
-      - 1,900k Iridescent Shards
-      - 900 Frosty Trinkets (starting 9th of December)
+     ${BP()} - 2,150,000 Bloodpoints
+     ${RF()} - 600 Rift Fragments
+     ${IS()} - 1,900k Iridescent Shards
+     ${Event_FT()} - 900 Frosty Trinkets (starting 9th of December)
     `,
   };
+
+  /* ------------------------------- currencies ------------------------------- */
+
+  function makeIcon(src, label) {
+    if (src) new Image().src = src;
+    return function () {
+      if (!src) return "";
+      return `<img class="inline-icon" src="${src}" alt="${label}" draggable="false">`;
+    };
+  }
+
+  const AC = makeIcon("Event/Images/auricCells.png");
+  const BP = makeIcon("Event/Images/bloodPoints.png");
+  const IS = makeIcon("Event/Images/iridescentShards.png");
+  const RF = makeIcon("Event/Images/riftFragments.png");
+  const Event_FT = makeIcon("Event/Images/frostyTrinkets.png");
 
   /* ------------------------------- snowflake ------------------------------ */
 
