@@ -55,12 +55,12 @@
   outline-offset: 4px;
 }
 
+/* snow around the button: two canvases, one behind and one over the button */
 .xmas-snow {
-  --fall: 190px;
   position: absolute;
   top: -70px;
   left: -34px;
-  right: -34px;
+  width: 132px;
   height: 190px;
   pointer-events: none;
 }
@@ -71,38 +71,6 @@
 
 .xmas-snow.front {
   z-index: 2;
-}
-
-.xmas-flake {
-  position: absolute;
-  top: 0;
-  width: var(--size);
-  height: var(--size);
-  background: #fff;
-  border-radius: 50%;
-  box-shadow: 0 0 6px rgba(255, 255, 255, 0.8);
-  opacity: 0;
-  animation: xmasFall var(--dur) linear var(--delay) infinite;
-}
-
-@keyframes xmasFall {
-  0% {
-    transform: translate3d(0, 0, 0);
-    opacity: 0;
-  }
-  10% {
-    opacity: var(--op);
-  }
-  50% {
-    transform: translate3d(var(--sway), calc(var(--fall) * 0.5), 0);
-  }
-  90% {
-    opacity: var(--op);
-  }
-  100% {
-    transform: translate3d(calc(var(--sway) * -0.5), var(--fall), 0);
-    opacity: 0;
-  }
 }
 
 /* ---------------------------------- page ---------------------------------- */
@@ -128,20 +96,13 @@
   visibility: visible;
 }
 
+/* snow behind the page, only drawn while the page is open */
 .xmas-modal-snow {
-  --fall: 100vh;
   position: absolute;
   inset: 0;
-  overflow: hidden;
+  width: 100%;
+  height: 100%;
   pointer-events: none;
-}
-
-.xmas-modal .xmas-flake {
-  animation-play-state: paused;
-}
-
-.xmas-modal.open .xmas-flake {
-  animation-play-state: running;
 }
 
 .xmas-panel {
