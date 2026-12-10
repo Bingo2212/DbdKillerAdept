@@ -52,14 +52,6 @@
   position: relative;
 }
 
-.icon:hover .perk-bg::before {
-  animation: perkColorCycle 3s steps(1, end) infinite;
-}
-
-.icon:hover .perk-bg::after {
-  animation: perkTierCycle 3s steps(1, end) infinite;
-}
-
 @keyframes perkColorCycle {
   0% {
     background-image: var(--perk-green);
@@ -88,4 +80,23 @@
   100% {
     background-image: var(--perk-t1);
   }
+}
+
+:is(.icon, .perk-card, .info-modal)[data-perk-step="0"] .perk-bg::before {
+  background-image: var(--perk-green);
+}
+:is(.icon, .perk-card, .info-modal)[data-perk-step="0"] .perk-bg::after {
+  background-image: var(--perk-t1);
+}
+:is(.icon, .perk-card, .info-modal)[data-perk-step="1"] .perk-bg::before {
+  background-image: var(--perk-blue);
+}
+:is(.icon, .perk-card, .info-modal)[data-perk-step="1"] .perk-bg::after {
+  background-image: var(--perk-t2);
+}
+:is(.icon, .perk-card, .info-modal)[data-perk-step="2"] .perk-bg::before {
+  background-image: var(--perk-purple);
+}
+:is(.icon, .perk-card, .info-modal)[data-perk-step="2"] .perk-bg::after {
+  background-image: var(--perk-t3);
 }

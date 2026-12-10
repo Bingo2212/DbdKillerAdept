@@ -192,6 +192,7 @@ body {
       border-box;
   box-shadow: 0 0 14px rgba(245, 197, 66, 0.3);
   animation: adeptSpin 5s linear infinite;
+  animation-play-state: paused;
 }
 
 .icon.checked::after {
@@ -755,14 +756,6 @@ body.info-open {
   object-fit: contain;
 }
 
-.info-modal.open .perk-bg::before {
-  animation: perkColorCycle 3s steps(1, end) infinite;
-}
-
-.info-modal.open .perk-bg::after {
-  animation: perkTierCycle 3s steps(1, end) infinite;
-}
-
 .info-section h3 {
   margin: 0 0 8px;
   font-size: 14px;
@@ -988,14 +981,6 @@ body.perks-mode .perks-wrap {
   background-image: var(--perk-t3);
 }
 
-.perk-card:hover .perk-bg::before {
-  animation: perkColorCycle 3s steps(1, end) infinite;
-}
-
-.perk-card:hover .perk-bg::after {
-  animation: perkTierCycle 3s steps(1, end) infinite;
-}
-
 .perk-card-body {
   min-width: 0;
 }
@@ -1089,32 +1074,6 @@ body.perks-mode .perks-wrap {
   opacity: 0.5;
   background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='500' height='120' viewBox='0 0 500 120'><filter id='n' x='0' y='0' width='100%25' height='100%25'><feTurbulence type='fractalNoise' baseFrequency='0.012 0.02' numOctaves='4' seed='9' stitchTiles='stitch'/><feColorMatrix type='matrix' values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 2.2 0 0 0 -1.1'/></filter><rect width='100%25' height='100%25' filter='url(%23n)'/></svg>");
   background-size: 500px 120px;
-}
-
-.perk-tooltip.visible .tooltip-header::before {
-  animation: smokeDriftSlow 90s linear infinite;
-}
-
-.perk-tooltip.visible .tooltip-header::after {
-  animation: smokeDriftFast 60s linear infinite;
-}
-
-@keyframes smokeDriftSlow {
-  from {
-    background-position-x: 0;
-  }
-  to {
-    background-position-x: 800px;
-  }
-}
-
-@keyframes smokeDriftFast {
-  from {
-    background-position-x: 0;
-  }
-  to {
-    background-position-x: 500px;
-  }
 }
 
 .tooltip-header h3,
@@ -1596,4 +1555,52 @@ body.tab-switching .icon.checked {
 .icon > img {
   transform: scale(1.055);
   transform-origin: 50% 100%;
+}
+
+/* ------------------------------ tooltip smoke ----------------------------- */
+
+.tooltip-header::before {
+  width: calc(100% + 800px);
+}
+
+.tooltip-header::after {
+  width: calc(100% + 500px);
+}
+
+.perk-tooltip.visible .tooltip-header::before {
+  animation: smokeSlideSlow 90s linear infinite;
+}
+
+.perk-tooltip.visible .tooltip-header::after {
+  animation: smokeSlideFast 60s linear infinite;
+}
+
+@keyframes smokeSlideSlow {
+  from {
+    transform: translateX(-800px);
+  }
+  to {
+    transform: translateX(0);
+  }
+}
+
+@keyframes smokeSlideFast {
+  from {
+    transform: translateX(-500px);
+  }
+  to {
+    transform: translateX(0);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .perk-tooltip.visible .tooltip-header::before,
+  .perk-tooltip.visible .tooltip-header::after {
+    animation: none;
+  }
+}
+
+.icon::before,
+.icon.checked::after {
+  z-index: 1;
 }
