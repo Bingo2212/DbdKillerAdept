@@ -1586,3 +1586,38 @@ body.tab-switching .icon.checked {
   transform: scale(1.055);
   transform-origin: 50% 100%;
 }
+
+/* ------------------------------ tooltip smoke ----------------------------- */
+
+.tooltip-header::before {
+  width: calc(100% + 800px);
+}
+
+.tooltip-header::after {
+  width: calc(100% + 500px);
+}
+
+@keyframes smokeSlideSlow {
+  from {
+    transform: translateX(-800px);
+  }
+  to {
+    transform: translateX(0);
+  }
+}
+
+@keyframes smokeSlideFast {
+  from {
+    transform: translateX(-500px);
+  }
+  to {
+    transform: translateX(0);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .perk-tooltip.visible .tooltip-header::before,
+  .perk-tooltip.visible .tooltip-header::after {
+    animation: none;
+  }
+}
