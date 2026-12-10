@@ -195,10 +195,6 @@ body {
   animation-play-state: paused;
 }
 
-.icon.checked:hover {
-  animation-play-state: running;
-}
-
 .icon.checked::after {
   content: "ADEPT";
   position: absolute;
@@ -1080,32 +1076,6 @@ body.perks-mode .perks-wrap {
   background-size: 500px 120px;
 }
 
-.perk-tooltip.visible .tooltip-header::before {
-  animation: smokeDriftSlow 90s linear infinite;
-}
-
-.perk-tooltip.visible .tooltip-header::after {
-  animation: smokeDriftFast 60s linear infinite;
-}
-
-@keyframes smokeDriftSlow {
-  from {
-    background-position-x: 0;
-  }
-  to {
-    background-position-x: 800px;
-  }
-}
-
-@keyframes smokeDriftFast {
-  from {
-    background-position-x: 0;
-  }
-  to {
-    background-position-x: 500px;
-  }
-}
-
 .tooltip-header h3,
 .tooltip-header .divider-container,
 .tooltip-header .character-info {
@@ -1597,6 +1567,14 @@ body.tab-switching .icon.checked {
   width: calc(100% + 500px);
 }
 
+.perk-tooltip.visible .tooltip-header::before {
+  animation: smokeSlideSlow 90s linear infinite;
+}
+
+.perk-tooltip.visible .tooltip-header::after {
+  animation: smokeSlideFast 60s linear infinite;
+}
+
 @keyframes smokeSlideSlow {
   from {
     transform: translateX(-800px);
@@ -1620,4 +1598,9 @@ body.tab-switching .icon.checked {
   .perk-tooltip.visible .tooltip-header::after {
     animation: none;
   }
+}
+
+.icon::before,
+.icon.checked::after {
+  z-index: 1;
 }
