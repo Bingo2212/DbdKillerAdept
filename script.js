@@ -2815,316 +2815,271 @@ function getPerkQuote(iconName, perkNumber) {
 const killerInfo = {
   "The Trapper": {
     abilityName: "Bear Trap",
-    abilityImage:
-      "images/powers/iconpowers_trap.png",
+    abilityImage: "images/powers/iconpowers_trap.png",
     ability: "",
     lore: "",
   },
   "The Wraith": {
     abilityName: "Wailing Bell",
-    abilityImage:
-      "images/powers/iconpowers_bell.png",
+    abilityImage: "images/powers/iconpowers_bell.png",
     ability: "",
     lore: "",
   },
   "The Hillbilly": {
     abilityName: "Chainsaw",
-    abilityImage:
-      "images/powers/iconpowers_chainsaw.png",
+    abilityImage: "images/powers/iconpowers_chainsaw.png",
     ability: "",
     lore: "",
   },
   "The Nurse": {
     abilityName: "Spencer's last breath",
-    abilityImage:
-      "images/powers/iconpowers_breath.png",
+    abilityImage: "images/powers/iconpowers_breath.png",
     ability: "",
     lore: "",
   },
   "The Shape": {
     abilityName: "Evil Within",
-    abilityImage:
-      "images/powers/t_ui_iconpowers_stalker.png",
+    abilityImage: "images/powers/t_ui_iconpowers_stalker.png",
     ability: "",
     lore: "",
   },
   "The Hag": {
     abilityName: "Blackened Catalyst",
-    abilityImage:
-      "images/powers/iconpowers_blackenedcatalyst.png",
+    abilityImage: "images/powers/iconpowers_blackenedcatalyst.png",
     ability: "",
     lore: "",
   },
   "The Doctor": {
     abilityName: "Carter's spark",
-    abilityImage:
-      "images/powers/iconpowers_cartersspark.png",
+    abilityImage: "images/powers/iconpowers_cartersspark.png",
     ability: "",
     lore: "",
   },
   "The Cannibal": {
     abilityName: "Bubba's chainsaw",
-    abilityImage:
-      "images/powers/iconpowers_bubbaschainsaw.png",
+    abilityImage: "images/powers/iconpowers_bubbaschainsaw.png",
     ability: "",
     lore: "",
   },
   "The Huntress": {
     abilityName: "Hunting Hatchets",
-    abilityImage:
-      "images/powers/iconpowers_huntinghatchets.png",
+    abilityImage: "images/powers/iconpowers_huntinghatchets.png",
     ability: "",
     lore: "",
   },
   "The Nightmare": {
     abilityName: "Dream Demon",
-    abilityImage:
-      "images/powers/iconpowers_dreamdemon.png",
+    abilityImage: "images/powers/iconpowers_dreamdemon.png",
     ability: "",
     lore: "",
   },
   "The Pig": {
     abilityName: "Jigsaw's Baptism",
-    abilityImage:
-      "images/powers/iconpowers_jigsawsbaptism.png",
+    abilityImage: "images/powers/iconpowers_jigsawsbaptism.png",
     ability: "",
     lore: "",
   },
   "The Clown": {
     abilityName: "The Afterpiece Tonic",
-    abilityImage:
-      "images/powers/iconpowers_gasbomb.png",
+    abilityImage: "images/powers/iconpowers_gasbomb.png",
     ability: "",
     lore: "",
   },
   "The Spirit": {
     abilityName: "Yamaoka's haunting",
-    abilityImage:
-      "images/powers/iconpowers_yamaokashaunting.png",
+    abilityImage: "images/powers/iconpowers_yamaokashaunting.png",
     ability: "",
     lore: "",
   },
   "The Legion": {
     abilityName: "Feral Frenzy",
-    abilityImage:
-      "images/powers/iconpowers_feralfrenzy.png",
+    abilityImage: "images/powers/iconpowers_feralfrenzy.png",
     ability: "",
     lore: "",
   },
   "The Plague": {
     abilityName: "Vile Purge",
-    abilityImage:
-      "images/powers/iconpowers_vilepurge.png",
+    abilityImage: "images/powers/iconpowers_vilepurge.png",
     ability: "",
     lore: "",
   },
   "The Ghost Face": {
     abilityName: "Night Shroud",
-    abilityImage:
-      "images/powers/iconpowers_nightshroud.png",
+    abilityImage: "images/powers/iconpowers_nightshroud.png",
     ability: "",
     lore: "",
   },
   "The Demogorgon": {
     abilityName: "Of The Abyss",
-    abilityImage:
-      "images/powers/iconpowers_oftheabyss.png",
+    abilityImage: "images/powers/iconpowers_oftheabyss.png",
     ability: "",
     lore: "",
   },
   "The Oni": {
     abilityName: "Yamaoka's Wrath",
-    abilityImage:
-      "images/powers/iconpowers_yamaokaswrath_demon.png",
+    abilityImage: "images/powers/iconpowers_yamaokaswrath_demon.png",
     ability: "",
     lore: "",
   },
   "The Deathslinger": {
     abilityName: "The Redeemer",
-    abilityImage:
-      "images/powers/iconpowers_theredeemer.png",
+    abilityImage: "images/powers/iconpowers_theredeemer.png",
     ability: "",
     lore: "",
   },
   "The Executioner": {
     abilityName: "Rites Of Judgement",
-    abilityImage:
-      "images/powers/iconpowers_ritesofjudgement.png",
+    abilityImage: "images/powers/iconpowers_ritesofjudgement.png",
     ability: "",
     lore: "",
   },
   "The Blight": {
     abilityName: "Blighted Corruption",
-    abilityImage:
-      "images/powers/iconpowers_blightedcorruption.png",
+    abilityImage: "images/powers/iconpowers_blightedcorruption.png",
     ability: "",
     lore: "",
   },
   "The Twins": {
     abilityName: "Blood Bond",
-    abilityImage:
-      "images/powers/iconpowers_bloodbond.png",
+    abilityImage: "images/powers/iconpowers_bloodbond.png",
     ability: "",
     lore: "",
   },
   "The Trickster": {
     abilityName: "Showstopper",
-    abilityImage:
-      "images/powers/iconpowers_showstopper.png",
+    abilityImage: "images/powers/iconpowers_showstopper.png",
     ability: "",
     lore: "",
   },
   "The Nemesis": {
     abilityName: "T-Virus",
-    abilityImage:
-      "images/powers/iconpowers_t-virus_mr1.png",
+    abilityImage: "images/powers/iconpowers_t-virus_mr1.png",
     ability: "",
     lore: "",
   },
   "The Cenobite": {
     abilityName: "Summons Of Pain",
-    abilityImage:
-      "images/powers/iconpowers_summonsofpain.png",
+    abilityImage: "images/powers/iconpowers_summonsofpain.png",
     ability: "",
     lore: "",
   },
   "The Artist": {
     abilityName: "Birds Of Torment",
-    abilityImage:
-      "images/powers/iconpowers_birdsoftorment.png",
+    abilityImage: "images/powers/iconpowers_birdsoftorment.png",
     ability: "",
     lore: "",
   },
   "The Onryō": {
     abilityName: "Deluge Of Fear",
-    abilityImage:
-      "images/powers/iconpowers_delugeoffear_demanifested.png",
+    abilityImage: "images/powers/iconpowers_delugeoffear_demanifested.png",
     ability: "",
     lore: "",
   },
   "The Dredge": {
     abilityName: "Reign Of Darkness",
-    abilityImage:
-      "images/powers/iconpowers_reignofdarkness.png",
+    abilityImage: "images/powers/iconpowers_reignofdarkness.png",
     ability: "",
     lore: "",
   },
   "The Mastermind": {
     abilityName: "Virulent Bound",
-    abilityImage:
-      "images/powers/iconpowers_virulentbound.png",
+    abilityImage: "images/powers/iconpowers_virulentbound.png",
     ability: "",
     lore: "",
   },
   "The Knight": {
     abilityName: "Guardia Compagnia",
-    abilityImage:
-      "images/powers/iconpowers_guardiacompagnia_carnifex.png",
+    abilityImage: "images/powers/iconpowers_guardiacompagnia_carnifex.png",
     ability: "",
     lore: "",
   },
   "The Skull Merchant": {
     abilityName: "Eyes In The Sky",
-    abilityImage:
-      "images/powers/iconpowers_eyesinthesky.png",
+    abilityImage: "images/powers/iconpowers_eyesinthesky.png",
     ability: "",
     lore: "",
   },
   "The Singularity": {
     abilityName: "Quantum Instantiation",
-    abilityImage:
-      "images/powers/iconpowers_quantuminstantiation.png",
+    abilityImage: "images/powers/iconpowers_quantuminstantiation.png",
     ability: "",
     lore: "",
   },
   "The Xenomorph": {
     abilityName: "Hidden Pursuit",
-    abilityImage:
-      "images/powers/iconpowers_hiddenpursuit.png",
+    abilityImage: "images/powers/iconpowers_hiddenpursuit.png",
     ability: "",
     lore: "",
   },
   "The Good Guy": {
     abilityName: "Playtime's Over",
-    abilityImage:
-      "images/powers/iconpowers_playtimesover.png",
+    abilityImage: "images/powers/iconpowers_playtimesover.png",
     ability: "",
     lore: "",
   },
   "The Unknown": {
     abilityName: "UVX",
-    abilityImage:
-      "images/powers/iconpowers_chargeuvx_k35.png",
+    abilityImage: "images/powers/iconpowers_chargeuvx_k35.png",
     ability: "",
     lore: "",
   },
   "The Lich": {
     abilityName: "Vile Darkness",
-    abilityImage:
-      "images/powers/iconpowers_viledarkness.png",
+    abilityImage: "images/powers/iconpowers_viledarkness.png",
     ability: "",
     lore: "",
   },
   "The Dark Lord": {
     abilityName: "Vampiric Shift",
-    abilityImage:
-      "images/powers/iconpowers_k37_shapeshift.png",
+    abilityImage: "images/powers/iconpowers_k37_shapeshift.png",
     ability: "",
     lore: "",
   },
   "The Houndmaster": {
     abilityName: "Scent Of Blood",
-    abilityImage:
-      "images/powers/iconpowers_k38_dashcommand.png",
+    abilityImage: "images/powers/iconpowers_k38_dashcommand.png",
     ability: "",
     lore: "",
   },
   "The Ghoul": {
     abilityName: "One-Eyed Terror",
-    abilityImage:
-      "images/powers/iconpowers_aimkaguneleap_k39.png",
+    abilityImage: "images/powers/iconpowers_aimkaguneleap_k39.png",
     ability: "",
     lore: "",
   },
   "The Animatronic": {
     abilityName: "Fazbear's Fright",
-    abilityImage:
-      "images/powers/iconpowers_throw.png",
+    abilityImage: "images/powers/iconpowers_throw.png",
     ability: "",
     lore: "",
   },
   "The Krasue": {
     abilityName: "Unbodied Flesh",
-    abilityImage:
-      "images/powers/iconpowers_headform_k41.png",
+    abilityImage: "images/powers/iconpowers_headform_k41.png",
     ability: "",
     lore: "",
   },
   "The First": {
     abilityName: "Test Subject \#001",
-    abilityImage:
-      "images/powers/t_ui_iconpowers_enterupsidedown.png",
+    abilityImage: "images/powers/t_ui_iconpowers_enterupsidedown.png",
     ability: "",
     lore: "",
   },
   "The Slasher": {
     abilityName: "Omnipresent Evil",
-    abilityImage:
-      "images/powers/t_ui_iconpowers_dramaticentrance.png",
+    abilityImage: "images/powers/t_ui_iconpowers_dramaticentrance.png",
     ability: "",
     lore: "",
   },
   "The Judgement": {
     abilityName: "Will Of The Gods",
-    abilityImage:
-      "images/powers/t_ui_iconpowers_chargeray.png",
+    abilityImage: "images/powers/t_ui_iconpowers_chargeray.png",
     ability: "",
     lore: "",
   },
   "The Terrifier": {
     abilityName: "Bag Of Toys",
-    abilityImage:
-      "images/powers/t_ui_iconpowers_garbagebag.png",
+    abilityImage: "images/powers/t_ui_iconpowers_garbagebag.png",
     ability: "",
     lore: "",
   },
