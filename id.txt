@@ -1,0 +1,21 @@
+Gen - Generator
+P - Pallet
+BW - Breakable Wall
+POB - Pools of Blood
+TR - Terror Radius
+SC - Skill Check
+A - Aura
+FL - Flashlight
+FC - Firecracker
+FB - Flashbang
+BM - Blast Mine
+O - Obsession
+H - Hex
+B - Blindness
+I - Item
+W - Window
+HS - Health State
+Basement - Basement
+Entity - Entity
+Surv - Survivor
+exitG - Exit Gate

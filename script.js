@@ -2872,6 +2872,22 @@ function Entity() {
   return makeIcon("images/icons/entityIcon.png", "Item");
 }
 
+function Surv() {
+  return makeIcon("images/icons/survivor.png", "Item");
+}
+
+function exitG() {
+  return makeIcon("images/icons/exitGate.png", "Item");
+}
+
+function W() {
+  return makeIcon("images/icons/window.png", "Item");
+}
+
+function HS() {
+  return makeIcon("images/icons/healthState.png", "Item");
+}
+
 function statusIcon(
   iconSrc,
   label,
