@@ -1827,3 +1827,8 @@ body.tab-switching .icon.checked {
   mask-image: conic-gradient(#000 var(--fx-p), transparent 0);
   animation: fxDrain var(--fx-dur, 10s) linear infinite;
 }
+
+.icon > img {
+  transform: scale(1.055);
+  transform-origin: 50% 100%;
+}
