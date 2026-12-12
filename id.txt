@@ -15,7 +15,17 @@ B - Blindness
 I - Item
 W - Window
 HS - Health State
+Hook - Hook
 Basement - Basement
 Entity - Entity
 Surv - Survivor
 exitG - Exit Gate
+
+--- (timer, seconds)
+this works by putting either nothing, false, or true and an amount of seconds for it to be animated. e.g. HasteIcon(true, 10) will animate the bright yellow circle to run down in 10 seconds. HasteIcon() or HasteIcon(false) will be without the bright yellow circle at all.
+
+HasteIcon - Haste
+BloodlustIcon - Bloodlust
+UndetectableIcon - Undetectable
+ExposedIcon - Exposed
+ExhaustedIcon - Exhausted

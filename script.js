@@ -2888,6 +2888,10 @@ function HS() {
   return makeIcon("images/icons/healthState.png", "Item");
 }
 
+function Hook() {
+  return makeIcon("images/icons/hook.png", "Item");
+}
+
 function statusIcon(
   iconSrc,
   label,
