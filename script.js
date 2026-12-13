@@ -1315,7 +1315,7 @@ const perkData = {
       quote: '""',
     },
     perk3: {
-      name: "Coup de Grâce",
+      name: "Coup De Grâce",
       description: `Whenever a Generator is completed, you earn <b>2</b> Tokens, up to <b>5</b>.<br><br>Whenever you lunge-attack, spend <b>1</b> Token to make it ${tiers(70, 75, 80)}% longer.`,
       quote: '""',
     },
@@ -2902,6 +2902,10 @@ function InjuredS() {
 
 function Totem() {
   return makeIcon("images/icons/totemIcon.png", "Totem");
+}
+
+function Chest() {
+  return makeIcon("images/icons/chest.png", "Chest");
 }
 
 function statusIcon(
