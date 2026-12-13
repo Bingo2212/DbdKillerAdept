@@ -2784,7 +2784,7 @@ function colorR(text) {
 }
 
 function colorBR(text) {
-  return `<span style='color: #ff2e2e'>${text}</span>`;
+  return `<b><span style='color: #ff2e2e'>${text}</span></b>`;
 }
 
 function colorY(text) {
