@@ -2892,12 +2892,16 @@ function Locker() {
   return makeIcon("images/icons/lockerIcon.png", "Locker");
 }
 
-function dyingS() {
+function DyingS() {
   return makeIcon("images/icons/dyingStateIcon.png", "Dying State");
 }
 
-function injuredS() {
+function InjuredS() {
   return makeIcon("images/icons/injuredStateIcon.png", "Injured State");
+}
+
+function Totem() {
+  return makeIcon("images/icons/totemIcon.png", "Totem");
 }
 
 function statusIcon(
