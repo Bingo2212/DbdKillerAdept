@@ -1177,7 +1177,7 @@ const perkData = {
         '"It shall be known across the land that the Gods curse the unfaithful." (The Tablet of Adiris, 3.7.)',
     },
     perk2: {
-      name: "Infectious Frigt",
+      name: "Infectious Fright",
       description: `Whenever a Survivor is downed, Survivors within your Terror Radius scream and you are alerted for ${tiers(4, 5, 6)}s.`,
       quote:
         '"Horror overcomes the heart of infidels who cry at the feet of the fallen." (Hymn of Praise, 11.4)',
@@ -2894,6 +2894,10 @@ function Hook() {
 
 function Locker() {
   return makeIcon("images/icons/locker.png", "Locker");
+}
+
+function dyingS() {
+  return makeIcon("images/icons/dyingState.png", "Dying State");
 }
 
 function statusIcon(
