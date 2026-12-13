@@ -2880,7 +2880,7 @@ function W() {
   return makeIcon("images/icons/windowIcon.png", "Window");
 }
 
-function HS() {
+function HealthS() {
   return makeIcon("images/icons/healthStateIcon.png", "Health State");
 }
 
@@ -3030,6 +3030,15 @@ function ObliviousIcon(timer, seconds) {
   );
 }
 
+function BrokenIcon(timer, seconds) {
+  return statusIcon(
+    "images/icons/brokenIcon.png",
+    "Broken",
+    "debuff",
+    timer,
+    seconds,
+  );
+}
 function getPerkName(iconName, perkNumber) {
   const killerData = perkData[iconName];
   if (!killerData) return "Perk Name";

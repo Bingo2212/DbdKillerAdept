@@ -14,11 +14,12 @@ H - Hex
 B - Blindness
 I - Item
 W - Window
-HS - Health State
+HealthS - Health State
 Hook - Hook
 Locker - Locker
-dyingS - Dying State
-injuredS - Injured State
+DyingS - Dying State
+InjuredS - Injured State
+Totem - Totem
 Basement - Basement
 Entity - Entity
 Surv - Survivor
