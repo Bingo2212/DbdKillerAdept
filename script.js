@@ -2869,31 +2869,35 @@ function Entity() {
 }
 
 function Surv() {
-  return makeIcon("images/icons/survivor.png", "Survivor");
+  return makeIcon("images/icons/survivorIcon.png", "Survivor");
 }
 
 function exitG() {
-  return makeIcon("images/icons/exitGate.png", "Exit Gate");
+  return makeIcon("images/icons/exitGateIcon.png", "Exit Gate");
 }
 
 function W() {
-  return makeIcon("images/icons/window.png", "Window");
+  return makeIcon("images/icons/windowIcon.png", "Window");
 }
 
 function HS() {
-  return makeIcon("images/icons/healthState.png", "Health State");
+  return makeIcon("images/icons/healthStateIcon.png", "Health State");
 }
 
 function Hook() {
-  return makeIcon("images/icons/hook.png", "Hook");
+  return makeIcon("images/icons/hookIcon.png", "Hook");
 }
 
 function Locker() {
-  return makeIcon("images/icons/locker.png", "Locker");
+  return makeIcon("images/icons/lockerIcon.png", "Locker");
 }
 
 function dyingS() {
-  return makeIcon("images/icons/dyingState.png", "Dying State");
+  return makeIcon("images/icons/dyingStateIcon.png", "Dying State");
+}
+
+function injuredS() {
+  return makeIcon("images/icons/injuredStateIcon.png", "Injured State");
 }
 
 function statusIcon(
@@ -2996,6 +3000,26 @@ function BlindnessIcon(timer, seconds) {
   return statusIcon(
     "images/icons/bIcon.png",
     "Blindness",
+    "debuff",
+    timer,
+    seconds,
+  );
+}
+
+function HemorrhageIcon(timer, seconds) {
+  return statusIcon(
+    "images/icons/pobIcon.png",
+    "Hemorrhage",
+    "debuff",
+    timer,
+    seconds,
+  );
+}
+
+function ObliviousIcon(timer, seconds) {
+  return statusIcon(
+    "images/icons/obliviousIcon.png",
+    "Oblivious",
     "debuff",
     timer,
     seconds,
