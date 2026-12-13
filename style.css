@@ -402,7 +402,7 @@ body {
 /* Tooltip Styling */
 .perk-tooltip {
   position: fixed;
-  width: 400px;
+  width: 450px;
   background: linear-gradient(to bottom, #121212, #050505);
   color: white;
   border: 1px solid rgba(255, 255, 255, 0.08);
@@ -1564,7 +1564,7 @@ body.tab-switching .icon.checked {
   animation-play-state: paused;
 }
 .inline-icon {
-  height: 2.3em;
+  height: 2em;
   width: auto;
   margin: -0.4em 0.15em;
   vertical-align: middle;

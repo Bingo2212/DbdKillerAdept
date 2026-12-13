@@ -2856,10 +2856,6 @@ function H() {
   return makeIcon("images/icons/hIcon.png", "Hex");
 }
 
-function B() {
-  return makeIcon("images/icons/bIcon.png", "Blindness");
-}
-
 function I() {
   return makeIcon("images/icons/itemIcon.png", "Item");
 }
@@ -2990,6 +2986,16 @@ function HinderedIcon(timer, seconds) {
   return statusIcon(
     "images/icons/hinderedIcon.png",
     "Hindered",
+    "debuff",
+    timer,
+    seconds,
+  );
+}
+
+function BlindnessIcon(timer, seconds) {
+  return statusIcon(
+    "images/icons/bIcon.png",
+    "Blindness",
     "debuff",
     timer,
     seconds,
