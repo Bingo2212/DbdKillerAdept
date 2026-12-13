@@ -2865,31 +2865,35 @@ function I() {
 }
 
 function Basement() {
-  return makeIcon("images/icons/basementIcon.png", "Item");
+  return makeIcon("images/icons/basementIcon.png", "Basement");
 }
 
 function Entity() {
-  return makeIcon("images/icons/entityIcon.png", "Item");
+  return makeIcon("images/icons/entityIcon.png", "Entity");
 }
 
 function Surv() {
-  return makeIcon("images/icons/survivor.png", "Item");
+  return makeIcon("images/icons/survivor.png", "Survivor");
 }
 
 function exitG() {
-  return makeIcon("images/icons/exitGate.png", "Item");
+  return makeIcon("images/icons/exitGate.png", "Exit Gate");
 }
 
 function W() {
-  return makeIcon("images/icons/window.png", "Item");
+  return makeIcon("images/icons/window.png", "Window");
 }
 
 function HS() {
-  return makeIcon("images/icons/healthState.png", "Item");
+  return makeIcon("images/icons/healthState.png", "Health State");
 }
 
 function Hook() {
-  return makeIcon("images/icons/hook.png", "Item");
+  return makeIcon("images/icons/hook.png", "Hook");
+}
+
+function Locker() {
+  return makeIcon("images/icons/locker.png", "Locker");
 }
 
 function statusIcon(
