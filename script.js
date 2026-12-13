@@ -2792,7 +2792,7 @@ function colorY(text) {
 }
 
 function colorO(text) {
-  return `<b><span style='color: #ff8800'>${text}</span></b>`;
+  return `<i><b><span style='color: #ff8800'>${text}</span></b></i>`;
 }
 
 function tiers(green, blue, purple) {

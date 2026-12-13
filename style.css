@@ -117,10 +117,10 @@ body {
 }
 
 .icon-images .bottom-img {
-  grid-column: 1 / -1; /* Span full width */
+  grid-column: 1 / -1;
   margin-top: 10px;
-  width: 50%; /* Make it the same width as the top images */
-  height: 80px; /* Same height as top images */
+  width: 50%;
+  height: 80px;
   margin-left: auto;
   margin-right: auto;
 }
@@ -1563,9 +1563,8 @@ body.filters-away .filter-buttons {
 body.tab-switching .icon.checked {
   animation-play-state: paused;
 }
-
 .inline-icon {
-  height: 1.7em;
+  height: 2.3em;
   width: auto;
   margin: -0.4em 0.15em;
   vertical-align: middle;
@@ -1590,6 +1589,7 @@ body.tab-switching .icon.checked {
   inset: 0;
   width: 100%;
   height: 100%;
+  z-index: 1;
 }
 
 .fx-ring .fx-icon {
@@ -1600,207 +1600,10 @@ body.tab-switching .icon.checked {
 }
 
 .fx-arrow {
-  height: 62%;
-  width: auto;
-  margin-left: -0.05em;
-}
-
-.fx-arrow.flip {
-  transform: rotate(180deg);
-}
-
-@property --fx-p {
-  syntax: "<percentage>";
-  initial-value: 100%;
-  inherits: false;
-}
-
-@keyframes fxDrain {
-  from {
-    --fx-p: 100%;
-  }
-  to {
-    --fx-p: 0%;
-  }
-}
-
-.perk-tooltip.visible .status-fx.timer .fx-fg {
-  -webkit-mask-image: conic-gradient(#000 var(--fx-p), transparent 0);
-  mask-image: conic-gradient(#000 var(--fx-p), transparent 0);
-  animation: fxDrain var(--fx-dur, 10s) linear infinite;
-}
-
-.inline-icon {
-  height: 1.7em;
-  width: auto;
-  margin: -0.4em 0.15em;
-  vertical-align: middle;
-}
-
-.status-fx {
-  display: inline-flex;
-  align-items: center;
-  height: 2.6em;
-  margin: -0.4em 0.15em;
-  vertical-align: middle;
-}
-
-.fx-ring {
-  position: relative;
   height: 100%;
-  aspect-ratio: 1;
-}
-
-.fx-ring img {
-  position: absolute;
-  inset: 0;
   width: 100%;
-  height: 100%;
-}
-
-.fx-ring .fx-icon {
-  inset: 18%;
-  width: 64%;
-  height: 64%;
-  object-fit: contain;
-}
-
-.fx-arrow {
-  height: 62%;
-  width: auto;
-  margin-left: -0.05em;
-}
-
-.fx-arrow.flip {
-  transform: rotate(180deg);
-}
-
-@property --fx-p {
-  syntax: "<percentage>";
-  initial-value: 100%;
-  inherits: false;
-}
-
-@keyframes fxDrain {
-  from {
-    --fx-p: 100%;
-  }
-  to {
-    --fx-p: 0%;
-  }
-}
-
-.perk-tooltip.visible .status-fx.timer .fx-fg {
-  -webkit-mask-image: conic-gradient(#000 var(--fx-p), transparent 0);
-  mask-image: conic-gradient(#000 var(--fx-p), transparent 0);
-  animation: fxDrain var(--fx-dur, 10s) linear infinite;
-}
-
-.inline-icon {
-  height: 1.7em;
-  width: auto;
-  margin: -0.4em 0.15em;
-  vertical-align: middle;
-}
-
-.status-fx {
-  display: inline-flex;
-  align-items: center;
-  height: 2.6em;
-  margin: -0.4em 0.15em;
-  vertical-align: middle;
-}
-
-.fx-ring {
-  position: relative;
-  height: 100%;
-  aspect-ratio: 1;
-}
-
-.fx-ring img {
-  position: absolute;
-  inset: 0;
-  width: 100%;
-  height: 100%;
-}
-
-.fx-ring .fx-icon {
-  inset: 18%;
-  width: 64%;
-  height: 64%;
-  object-fit: contain;
-}
-
-.fx-arrow {
-  height: 62%;
-  width: auto;
-  margin-left: -0.05em;
-}
-
-.fx-arrow.flip {
-  transform: rotate(180deg);
-}
-
-@property --fx-p {
-  syntax: "<percentage>";
-  initial-value: 100%;
-  inherits: false;
-}
-
-@keyframes fxDrain {
-  from {
-    --fx-p: 100%;
-  }
-  to {
-    --fx-p: 0%;
-  }
-}
-
-.perk-tooltip.visible .status-fx.timer .fx-fg {
-  -webkit-mask-image: conic-gradient(#000 var(--fx-p), transparent 0);
-  mask-image: conic-gradient(#000 var(--fx-p), transparent 0);
-  animation: fxDrain var(--fx-dur, 10s) linear infinite;
-}
-
-.inline-icon {
-  height: 1.7em;
-  width: auto;
-  margin: -0.4em 0.15em;
-  vertical-align: middle;
-}
-
-.status-fx {
-  display: inline-flex;
-  align-items: center;
-  height: 2.6em;
-  margin: -0.4em 0.15em;
-  vertical-align: middle;
-}
-
-.fx-ring {
-  position: relative;
-  height: 100%;
-  aspect-ratio: 1;
-}
-
-.fx-ring img {
-  position: absolute;
-  inset: 0;
-  width: 100%;
-  height: 100%;
-}
-
-.fx-ring .fx-icon {
-  inset: 18%;
-  width: 64%;
-  height: 64%;
-  object-fit: contain;
-}
-
-.fx-arrow {
-  height: 62%;
-  width: auto;
-  margin-left: -0.05em;
+  margin-left: -0.6em;
+  z-index: 2;
 }
 
 .fx-arrow.flip {
