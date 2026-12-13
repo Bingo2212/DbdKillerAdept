@@ -1,3 +1,14 @@
+/*
+Wiki style perk descriptions
+
+Text adapted from the Dead by Daylight Wiki (https://deadbydaylight.wiki.gg/),
+licensed under CC BY-NC-SA 3.0:
+https://creativecommons.org/licenses/by-nc-sa/3.0/
+
+Changes: wording and formatting adapted for this site (HTML tags, tier colors).
+Like the original, this file is shared uner CC BY-NC-SA 3.0.
+*/
+
 const wikiPerks = {
   Agitation: `While carrying a Survivor, <i>Agitation</i> activates:<ul><li><b>Increases</b> your Carrying speed by ${tiers(14, 16, 18)} %.</li><li><b>Increases</b> your ${colorR("Terror Radius")}${TR()} by ${colorY("+12 metres")}.</li></ul>`,
   "Brutal Strength": `While performing the <i>Break or Damage</i> action on ${colorR("Breakable Walls")}${BW()}, ${colorR("Pallets")}${P()}, or ${colorR("Generators")}${Gen()}, <i>Brutal Strength</i> triggers its effect:<ul><li><b>Increases</b> the Action speed by ${tiers(10, 15, 20)} %.</li></ul>`,
