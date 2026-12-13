@@ -1570,7 +1570,7 @@ const perkData = {
     },
     perk3: {
       name: "Dark Arrogance",
-      description: `You basic-vault Windows ${tiers(15, 20, 25)}% faster.<br><br>Your basic-attack cooldown is <b>10</b>% shorter.<br><br>Whenever you are blinded or Pallet-stunned, the duration is <b>25</b>% longer.`,
+      description: `You basic-vault Windows <b>15</b>% faster.<br><br>Your basic-attack cooldown is ${tiers(13, 14, 15)}% shorter.<br><br>Whenever you are blinded or Pallet-stunned, the duration is <b>15</b>% longer.`,
       quote: '"Run all you want. I will not be denied"-Vecna',
     },
   },
@@ -1651,7 +1651,7 @@ const perkData = {
   "The Krasue": {
     perk1: {
       name: "Ravenous",
-      description: `The first time you hook each Survivor, you earn <b>1</b> Token. For each Token:<ul><li>Gain <b>4</b>% ${colorC("Haste")} while carrying a Survivor.</li><li>Hook Survivors <b>4</b>% faster.</li></ul>When you have <b>4</b> Tokens, all Survivors:<ul><li>Scream.</li><li>Gain ${colorR("Exposed")} for ${tiers(80, 85, 90)}s.</li></ul>`,
+      description: `The first time you hook each Survivor, you earn <b>1</b> Token. For each Token:<ul><li>Gain <b>4</b>% ${colorC("Haste")} while carrying a Survivor.</li><li>Hook Survivors <b>4</b>% faster.</li></ul>When you have <b>4</b> Tokens, all Survivors:<ul><li>Scream.</li><li>Gain ${colorR("Exposed")} for ${tiers(60, 65, 70)}s.</li></ul>`,
       quote:
         "\"Weeping Givenra's blood streams/The devil smells the weak.\"-FAbbro Barone's Ginevra",
     },
@@ -1806,7 +1806,7 @@ const perkData = {
   "Jake Park": {
     perk1: {
       name: "Calm Spirit",
-      description: `You do not scare Crows or scream.<br><br>You bless and cleanse Totems, and unlock Chests silently, and ${tiers(8, 9, 10)}% faster.`,
+      description: `You do not scare Crows or scream.<br><br>You bless and cleanse Totems, and unlock Chests silently, and ${tiers(23, 24, 25)}% faster.`,
       quote: '""',
     },
     perk2: {
@@ -3747,7 +3747,7 @@ const genericPerks = [
     name: "Dark Sense",
     role: "Survivor",
     src: "images/perks/iconperks_darksense.png",
-    description: `Whenever a Generator is completed, when the Killer gets within <b>20</b>m of you, for ${tiers(13, 14, 15)}s:<ul><li>You see the Auras of Pallets and Windows within <b>32</b>m.</li><li>You see the Auras of other Survivors.</li><li>You see the Killer's Aura.</li></ul>`,
+    description: `When the trial starts, and after a Generator is completed, you earn <b>1</b> Token, up to <b>5</b>.<br>Whenever a Generator is completed, when the Killer gets within <b>20</b>m of you, for ${tiers(13, 14, 15)}s:<ul><li>You see the Auras of Pallets and Windows within <b>32</b>m.</li><li>You see the Auras of other Survivors.</li><li>You see the Killer's Aura.</li></ul>`,
     quote: `"Slow down, don't rush and try not to worry so much! The best way to beat him is to know how he thinks."-Lost Tapes: Murf`,
   },
   {
@@ -3810,7 +3810,7 @@ const genericPerks = [
     name: "Slippery Meat",
     role: "Survivor",
     src: "images/perks/iconperks_slipperymeat.png",
-    description: `Other Survivors unhook you ${tiers(90, 95, 100)}% faster.<br><br>Whenever you are unhooked, you gain <b>5</b>% more Haste.`,
+    description: `Other Survivors unhook you ${tiers(65, 70, 75)}% faster.<br><br>Whenever you are unhooked, you gain <b>7</b>% more Haste.`,
     quote: ``,
   },
   {
@@ -3897,7 +3897,7 @@ const genericPerks = [
     name: "Scourge Hook: Monstrous Shrine",
     role: "Killer",
     src: "images/perks/iconperks_scourgehookmonstrousshrine.png",
-    description: `When the Trial starts:<ul><li>4 random Hooks become Scourge Hooks.</li><li>The Basement Hooks become Scourge Hooks.</li></ul>While you are at least <b>24</b>m away from a Survivor on a Scourge Hook, any Generator that isn't being repaired regresses at ${tiers(150, 175, 200)}% speed.`,
+    description: `When the Trial starts:<ul><li>4 random Hooks become Scourge Hooks.</li><li>The Basement Hooks become Scourge Hooks.</li></ul>While you are at least <b>24</b>m away from a Survivor on a Scourge Hook, any Generator that isn't being repaired regresses at <b>200</b>% speed.<br>When the Survivor is no longer hooked this effect ends in ${tiers(20, 25, 30)}s.`,
     quote: `"Then you will know that there is no escape. When hanging in the depths, you face the dark one."`,
   },
   {
@@ -3925,7 +3925,7 @@ const genericPerks = [
     name: "Whispers",
     role: "Killer",
     src: "images/perks/iconperks_whispers.png",
-    description: `While within ${tiers(28, 26, 24)}m of a Survivor, you randomly hear whispers.<br><br>While more than ${tiers(28, 26, 24)}m away from a Survivor, gain <b>5</b>% ${colorC("Haste")}.`,
+    description: `While within ${tiers(28, 26, 24)}m of a Survivor, you randomly hear whispers.<br><br>While more than ${tiers(28, 26, 24)}m away from a Survivor, gain <b>7</b>% ${colorC("Haste")}.`,
     quote: `"It's unclear as to the motivations of The Fog, but it is undeniable that it often takes the beast's side."-Notebook`,
   },
   {
