@@ -19,6 +19,7 @@ Hook - Hook
 Locker - Locker
 DyingS - Dying State
 InjuredS - Injured State
+HealthyS - Healthy State
 Totem - Totem
 Basement - Basement
 Entity - Entity

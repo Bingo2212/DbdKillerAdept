@@ -2908,6 +2908,10 @@ function Chest() {
   return makeIcon("images/icons/chest.png", "Chest");
 }
 
+function HealthyS() {
+  return makeIcon("images/icons/healthyIcon.png", "Healthy State");
+}
+
 function statusIcon(
   iconSrc,
   label,
