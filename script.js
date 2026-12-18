@@ -2791,8 +2791,12 @@ function colorY(text) {
   return `<b><span style='color: #FFD500'>${text}</span></b>`;
 }
 
+function colorOT(text) {
+  return `<b><span style='color: #ff9a26'>${text}</span></b>`;
+}
+
 function colorO(text) {
-  return `<i><b><span style='color: #ff8800'>${text}</span></b></i>`;
+  return `<i><b><span style='color: #ac5c00'>${text}</span></b></i>`;
 }
 
 function tiers(green, blue, purple) {
