@@ -2916,6 +2916,10 @@ function HealthyS() {
   return makeIcon("images/icons/healthyIcon.png", "Healthy State");
 }
 
+function Crow() {
+  return makeIcon("images/icons/crowIcon.png", "Crow");
+}
+
 function statusIcon(
   iconSrc,
   label,
