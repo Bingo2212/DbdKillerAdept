@@ -1,7 +1,8 @@
-@import url("https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:wght@500;600;700&display=swap");
+@import url("https://fonts.googleapis.com/css?family=Rubik");
 
 body {
-  font-family: sans-serif;
+  font-family: "Rubik", sans-serif;
+  font-size: 13px;
   background-color: #1a1a1a;
   color: #fff;
   display: flex;
@@ -116,10 +117,10 @@ body {
 }
 
 .icon-images .bottom-img {
-  grid-column: 1 / -1; /* Span full width */
+  grid-column: 1 / -1;
   margin-top: 10px;
-  width: 50%; /* Make it the same width as the top images */
-  height: 80px; /* Same height as top images */
+  width: 50%;
+  height: 80px;
   margin-left: auto;
   margin-right: auto;
 }
@@ -287,6 +288,17 @@ body {
 
 .image-sources {
   position: fixed;
+  bottom: 60px;
+  left: 20px;
+  font-size: 16px;
+  color: #ccc;
+  background-color: rgba(0, 0, 0, 0.5);
+  padding: 10px;
+  border-radius: 5px;
+}
+
+.game-version {
+  position: fixed;
   bottom: 20px;
   left: 20px;
   font-size: 16px;
@@ -390,7 +402,7 @@ body {
 /* Tooltip Styling */
 .perk-tooltip {
   position: fixed;
-  width: 400px;
+  width: 450px;
   background: linear-gradient(to bottom, #121212, #050505);
   color: white;
   border: 1px solid rgba(255, 255, 255, 0.08);
@@ -423,7 +435,7 @@ body {
 .perk-tooltip h3,
 .perk-tooltip .character-name,
 .perk-tooltip .rarity {
-  font-family: "Barlow Semi Condensed", sans-serif;
+  font-family: "Rubik", sans-serif;
 }
 
 .perk-tooltip .divider-container {
@@ -469,7 +481,7 @@ body {
 }
 
 .perk-tooltip p {
-  font-size: 17px;
+  font-size: 15px;
   line-height: 1.55;
   color: #e6e6e6;
   margin: 0;
@@ -1551,56 +1563,75 @@ body.filters-away .filter-buttons {
 body.tab-switching .icon.checked {
   animation-play-state: paused;
 }
+.inline-icon {
+  height: 2em;
+  width: auto;
+  margin: -0.4em 0.15em;
+  vertical-align: middle;
+}
+
+.status-fx {
+  display: inline-flex;
+  align-items: center;
+  height: 2.6em;
+  margin: -0.4em 0.15em;
+  vertical-align: middle;
+}
+
+.fx-ring {
+  position: relative;
+  height: 100%;
+  aspect-ratio: 1;
+}
+
+.fx-ring img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 1;
+}
+
+.fx-ring .fx-icon {
+  inset: 18%;
+  width: 64%;
+  height: 64%;
+  object-fit: contain;
+}
+
+.fx-arrow {
+  height: 100%;
+  width: 100%;
+  margin-left: -0.6em;
+  z-index: 2;
+}
+
+.fx-arrow.flip {
+  transform: rotate(180deg);
+}
+
+@property --fx-p {
+  syntax: "<percentage>";
+  initial-value: 100%;
+  inherits: false;
+}
+
+@keyframes fxDrain {
+  from {
+    --fx-p: 100%;
+  }
+  to {
+    --fx-p: 0%;
+  }
+}
+
+.perk-tooltip.visible .status-fx.timer .fx-fg {
+  -webkit-mask-image: conic-gradient(#000 var(--fx-p), transparent 0);
+  mask-image: conic-gradient(#000 var(--fx-p), transparent 0);
+  animation: fxDrain var(--fx-dur, 10s) linear infinite;
+}
 
 .icon > img {
   transform: scale(1.055);
   transform-origin: 50% 100%;
-}
-
-/* ------------------------------ tooltip smoke ----------------------------- */
-
-.tooltip-header::before {
-  width: calc(100% + 800px);
-}
-
-.tooltip-header::after {
-  width: calc(100% + 500px);
-}
-
-.perk-tooltip.visible .tooltip-header::before {
-  animation: smokeSlideSlow 90s linear infinite;
-}
-
-.perk-tooltip.visible .tooltip-header::after {
-  animation: smokeSlideFast 60s linear infinite;
-}
-
-@keyframes smokeSlideSlow {
-  from {
-    transform: translateX(-800px);
-  }
-  to {
-    transform: translateX(0);
-  }
-}
-
-@keyframes smokeSlideFast {
-  from {
-    transform: translateX(-500px);
-  }
-  to {
-    transform: translateX(0);
-  }
-}
-
-@media (prefers-reduced-motion: reduce) {
-  .perk-tooltip.visible .tooltip-header::before,
-  .perk-tooltip.visible .tooltip-header::after {
-    animation: none;
-  }
-}
-
-.icon::before,
-.icon.checked::after {
-  z-index: 1;
 }

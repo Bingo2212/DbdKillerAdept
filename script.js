@@ -940,7 +940,7 @@ const perkData = {
       name: "Bloodhound",
       description: `Pools of Blood are brighter and last <b>${colorG("2")}/${colorB("3")}/${colorP("4")}</b>s longer.`,
       quote:
-        '"Pebbles shimmering in the moonlight; mz life drips down a trail so easy to follow.',
+        '"Pebbles shimmering in the moonlight; my life drips down a trail so easy to follow.',
     },
     perk2: {
       name: "Predator",
@@ -1048,7 +1048,7 @@ const perkData = {
   },
   "The Cannibal": {
     perk1: {
-      name: "Barbecue & Chili",
+      name: "Barbecue & Chilli",
       description: `Whenever you hook a Survivor, for <b>5</b>s, you see the Auras of all Survivors who are at least ${tiers(60, 50, 40)}m away from the hooked Survivor.`,
       quote:
         "\"I just can't take no pleasure in killing. There's just some things you gotta do. Don't mean you have to like it.\"-Drayton Sawyer",
@@ -1177,7 +1177,7 @@ const perkData = {
         '"It shall be known across the land that the Gods curse the unfaithful." (The Tablet of Adiris, 3.7.)',
     },
     perk2: {
-      name: "Infectious Frigt",
+      name: "Infectious Fright",
       description: `Whenever a Survivor is downed, Survivors within your Terror Radius scream and you are alerted for ${tiers(4, 5, 6)}s.`,
       quote:
         '"Horror overcomes the heart of infidels who cry at the feet of the fallen." (Hymn of Praise, 11.4)',
@@ -1315,7 +1315,7 @@ const perkData = {
       quote: '""',
     },
     perk3: {
-      name: "Coup de Grâce",
+      name: "Coup De Grâce",
       description: `Whenever a Generator is completed, you earn <b>2</b> Tokens, up to <b>5</b>.<br><br>Whenever you lunge-attack, spend <b>1</b> Token to make it ${tiers(70, 75, 80)}% longer.`,
       quote: '""',
     },
@@ -1570,7 +1570,7 @@ const perkData = {
     },
     perk3: {
       name: "Dark Arrogance",
-      description: `You basic-vault Windows ${tiers(15, 20, 25)}% faster.<br><br>Your basic-attack cooldown is <b>10</b>% shorter.<br><br>Whenever you are blinded or Pallet-stunned, the duration is <b>25</b>% longer.`,
+      description: `You basic-vault Windows <b>15</b>% faster.<br><br>Your basic-attack cooldown is ${tiers(13, 14, 15)}% shorter.<br><br>Whenever you are blinded or Pallet-stunned, the duration is <b>15</b>% longer.`,
       quote: '"Run all you want. I will not be denied"-Vecna',
     },
   },
@@ -1651,7 +1651,7 @@ const perkData = {
   "The Krasue": {
     perk1: {
       name: "Ravenous",
-      description: `The first time you hook each Survivor, you earn <b>1</b> Token. For each Token:<ul><li>Gain <b>4</b>% ${colorC("Haste")} while carrying a Survivor.</li><li>Hook Survivors <b>4</b>% faster.</li></ul>When you have <b>4</b> Tokens, all Survivors:<ul><li>Scream.</li><li>Gain ${colorR("Exposed")} for ${tiers(80, 85, 90)}s.</li></ul>`,
+      description: `The first time you hook each Survivor, you earn <b>1</b> Token. For each Token:<ul><li>Gain <b>4</b>% ${colorC("Haste")} while carrying a Survivor.</li><li>Hook Survivors <b>4</b>% faster.</li></ul>When you have <b>4</b> Tokens, all Survivors:<ul><li>Scream.</li><li>Gain ${colorR("Exposed")} for ${tiers(60, 65, 70)}s.</li></ul>`,
       quote:
         "\"Weeping Givenra's blood streams/The devil smells the weak.\"-FAbbro Barone's Ginevra",
     },
@@ -1806,7 +1806,7 @@ const perkData = {
   "Jake Park": {
     perk1: {
       name: "Calm Spirit",
-      description: `You do not scare Crows or scream.<br><br>You bless and cleanse Totems, and unlock Chests silently, and ${tiers(8, 9, 10)}% faster.`,
+      description: `You do not scare Crows or scream.<br><br>You bless and cleanse Totems, and unlock Chests silently, and ${tiers(23, 24, 25)}% faster.`,
       quote: '""',
     },
     perk2: {
@@ -2783,10 +2783,278 @@ function colorR(text) {
   return `<span style='color: #FF4500'>${text}</span>`;
 }
 
+function colorBR(text) {
+  return `<b><span style='color: #ff2e2e'>${text}</span></b>`;
+}
+
+function colorY(text) {
+  return `<b><span style='color: #FFD500'>${text}</span></b>`;
+}
+
+function colorOT(text) {
+  return `<b><span style='color: #ff9a26'>${text}</span></b>`;
+}
+
+function colorO(text) {
+  return `<i><b><span style='color: #ac5c00'>${text}</span></b></i>`;
+}
+
 function tiers(green, blue, purple) {
   return `<b>${colorG(green)}/${colorB(blue)}/${colorP(purple)}</b>`;
 }
 
+function makeIcon(src, label) {
+  if (!src) return "";
+  return `<img class="inline-icon" src="${src}" alt="${label}" draggable="false">`;
+}
+
+function Gen() {
+  return makeIcon("images/icons/generatorIcon.png", "Generator");
+}
+
+function P() {
+  return makeIcon("images/icons/palletIcon.png", "Pallet");
+}
+
+function BW() {
+  return makeIcon("images/icons/bWallIcon.png", "Breakable Wall");
+}
+
+function POB() {
+  return makeIcon("images/icons/pobIcon.png", "Pools of Blood");
+}
+
+function TR() {
+  return makeIcon("images/icons/trIcon.png", "Terror Radius");
+}
+
+function SC() {
+  return makeIcon("images/icons/scIcon.png", "Skill Check");
+}
+
+function A() {
+  return makeIcon("images/icons/auraIcon.png", "Aura");
+}
+
+function FL() {
+  return makeIcon("images/icons/flIcon.png", "Flashlight");
+}
+
+function FC() {
+  return makeIcon("images/icons/fcIcon.png", "Firecracker");
+}
+
+function FB() {
+  return makeIcon("images/icons/fbIcon.png", "Flashbang");
+}
+
+function BM() {
+  return makeIcon("images/icons/bmIcon.png", "Blast Mine");
+}
+
+function O() {
+  return makeIcon("images/icons/oIcon.png", "Obsession");
+}
+
+function H() {
+  return makeIcon("images/icons/hIcon.png", "Hex");
+}
+
+function I() {
+  return makeIcon("images/icons/itemIcon.png", "Item");
+}
+
+function Basement() {
+  return makeIcon("images/icons/basementIcon.png", "Basement");
+}
+
+function Entity() {
+  return makeIcon("images/icons/entityIcon.png", "Entity");
+}
+
+function Surv() {
+  return makeIcon("images/icons/survivorIcon.png", "Survivor");
+}
+
+function exitG() {
+  return makeIcon("images/icons/exitGateIcon.png", "Exit Gate");
+}
+
+function W() {
+  return makeIcon("images/icons/windowIcon.png", "Window");
+}
+
+function HealthS() {
+  return makeIcon("images/icons/healthStateIcon.png", "Health State");
+}
+
+function Hook() {
+  return makeIcon("images/icons/hookIcon.png", "Hook");
+}
+
+function Locker() {
+  return makeIcon("images/icons/lockerIcon.png", "Locker");
+}
+
+function DyingS() {
+  return makeIcon("images/icons/dyingStateIcon.png", "Dying State");
+}
+
+function InjuredS() {
+  return makeIcon("images/icons/injuredStateIcon.png", "Injured State");
+}
+
+function Totem() {
+  return makeIcon("images/icons/totemIcon.png", "Totem");
+}
+
+function Chest() {
+  return makeIcon("images/icons/chest.png", "Chest");
+}
+
+function HealthyS() {
+  return makeIcon("images/icons/healthyIcon.png", "Healthy State");
+}
+
+function Crow() {
+  return makeIcon("images/icons/crowIcon.png", "Crow");
+}
+
+function statusIcon(
+  iconSrc,
+  label,
+  kind = "buff",
+  timer = false,
+  seconds = 10,
+) {
+  const kinds = {
+    buff: {
+      bg: "images/icons/buffBgIcon.png",
+      fg: "images/icons/buffFgIcon.png",
+      arrow: "images/icons/arrowIcon.png",
+      flip: true,
+    },
+    debuff: {
+      bg: "images/icons/debuffBgIcon.png",
+      fg: "images/icons/debuffFgIcon.png",
+      arrow: "images/icons/arrowIcon.png",
+      flip: false,
+    },
+  };
+  const k = kinds[kind];
+  if (!iconSrc || !k) return "";
+
+  const img = (cls, src) =>
+    src ? `<img class="${cls}" src="${src}" alt="" draggable="false">` : "";
+  const dur = timer ? ` style="--fx-dur:${seconds}s"` : "";
+
+  return (
+    `<span class="status-fx ${kind}${timer ? " timer" : ""}"${dur} role="img" aria-label="${label}">` +
+    `<span class="fx-ring">${img("fx-bg", k.bg)}${timer ? img("fx-fg", k.fg) : ""}${img("fx-icon", iconSrc)}</span>` +
+    img(k.flip ? "fx-arrow flip" : "fx-arrow", k.arrow) +
+    `</span>`
+  );
+}
+
+function HasteIcon(timer, seconds) {
+  return statusIcon(
+    "images/icons/hasteIcon.png",
+    "Haste",
+    "buff",
+    timer,
+    seconds,
+  );
+}
+
+function BloodlustIcon(timer, seconds) {
+  return statusIcon(
+    "images/icons/bloodlIcon.png",
+    "Bloodlust",
+    "buff",
+    timer,
+    seconds,
+  );
+}
+
+function UndetectableIcon(timer, seconds) {
+  return statusIcon(
+    "images/icons/uIcon.png",
+    "Undetectable",
+    "buff",
+    timer,
+    seconds,
+  );
+}
+
+function ExposedIcon(timer, seconds) {
+  return statusIcon(
+    "images/icons/exposedIcon.png",
+    "Exposed",
+    "debuff",
+    timer,
+    seconds,
+  );
+}
+
+function ExhaustedIcon(timer, seconds) {
+  return statusIcon(
+    "images/icons/exhaustedIcon.png",
+    "Exhausted",
+    "debuff",
+    timer,
+    seconds,
+  );
+}
+
+function HinderedIcon(timer, seconds) {
+  return statusIcon(
+    "images/icons/hinderedIcon.png",
+    "Hindered",
+    "debuff",
+    timer,
+    seconds,
+  );
+}
+
+function BlindnessIcon(timer, seconds) {
+  return statusIcon(
+    "images/icons/bIcon.png",
+    "Blindness",
+    "debuff",
+    timer,
+    seconds,
+  );
+}
+
+function HemorrhageIcon(timer, seconds) {
+  return statusIcon(
+    "images/icons/pobIcon.png",
+    "Hemorrhage",
+    "debuff",
+    timer,
+    seconds,
+  );
+}
+
+function ObliviousIcon(timer, seconds) {
+  return statusIcon(
+    "images/icons/obliviousIcon.png",
+    "Oblivious",
+    "debuff",
+    timer,
+    seconds,
+  );
+}
+
+function BrokenIcon(timer, seconds) {
+  return statusIcon(
+    "images/icons/brokenIcon.png",
+    "Broken",
+    "debuff",
+    timer,
+    seconds,
+  );
+}
 function getPerkName(iconName, perkNumber) {
   const killerData = perkData[iconName];
   if (!killerData) return "Perk Name";
@@ -3282,6 +3550,7 @@ const perkTooltips = {};
 
 function attachPerkTooltip(target, tooltip) {
   target.addEventListener("mouseenter", () => {
+    if (tooltip._refresh) tooltip._refresh();
     const rect = target.getBoundingClientRect();
 
     tooltip.style.left = rect.right + 10 + "px";
@@ -3335,7 +3604,15 @@ function buildTeachableTooltip(icon, i) {
   tooltip.appendChild(characterInfo);
 
   const description = document.createElement("p");
-  description.innerHTML = getPerkDescription(icon.name, i + 1);
+  const renderDescription = () => {
+    const ingame = getPerkDescription(icon.name, i + 1);
+    description.innerHTML =
+      typeof pickPerkDescription === "function"
+        ? pickPerkDescription(getPerkName(icon.name, i + 1), ingame)
+        : ingame;
+  };
+  renderDescription();
+  tooltip._refresh = renderDescription;
   tooltip.appendChild(description);
 
   const quoteText = getPerkQuote(icon.name, i + 1);
@@ -3537,7 +3814,7 @@ const genericPerks = [
     name: "Dark Sense",
     role: "Survivor",
     src: "images/perks/iconperks_darksense.png",
-    description: `Whenever a Generator is completed, when the Killer gets within <b>20</b>m of you, for ${tiers(13, 14, 15)}s:<ul><li>You see the Auras of Pallets and Windows within <b>32</b>m.</li><li>You see the Auras of other Survivors.</li><li>You see the Killer's Aura.</li></ul>`,
+    description: `When the trial starts, and after a Generator is completed, you earn <b>1</b> Token, up to <b>5</b>.<br>Whenever a Generator is completed, when the Killer gets within <b>20</b>m of you, for ${tiers(13, 14, 15)}s:<ul><li>You see the Auras of Pallets and Windows within <b>32</b>m.</li><li>You see the Auras of other Survivors.</li><li>You see the Killer's Aura.</li></ul>`,
     quote: `"Slow down, don't rush and try not to worry so much! The best way to beat him is to know how he thinks."-Lost Tapes: Murf`,
   },
   {
@@ -3600,7 +3877,7 @@ const genericPerks = [
     name: "Slippery Meat",
     role: "Survivor",
     src: "images/perks/iconperks_slipperymeat.png",
-    description: `Other Survivors unhook you ${tiers(90, 95, 100)}% faster.<br><br>Whenever you are unhooked, you gain <b>5</b>% more Haste.`,
+    description: `Other Survivors unhook you ${tiers(65, 70, 75)}% faster.<br><br>Whenever you are unhooked, you gain <b>7</b>% more Haste.`,
     quote: ``,
   },
   {
@@ -3687,7 +3964,7 @@ const genericPerks = [
     name: "Scourge Hook: Monstrous Shrine",
     role: "Killer",
     src: "images/perks/iconperks_scourgehookmonstrousshrine.png",
-    description: `When the Trial starts:<ul><li>4 random Hooks become Scourge Hooks.</li><li>The Basement Hooks become Scourge Hooks.</li></ul>While you are at least <b>24</b>m away from a Survivor on a Scourge Hook, any Generator that isn't being repaired regresses at ${tiers(150, 175, 200)}% speed.`,
+    description: `When the Trial starts:<ul><li>4 random Hooks become Scourge Hooks.</li><li>The Basement Hooks become Scourge Hooks.</li></ul>While you are at least <b>24</b>m away from a Survivor on a Scourge Hook, any Generator that isn't being repaired regresses at <b>200</b>% speed.<br>When the Survivor is no longer hooked this effect ends in ${tiers(20, 25, 30)}s.`,
     quote: `"Then you will know that there is no escape. When hanging in the depths, you face the dark one."`,
   },
   {
@@ -3715,7 +3992,7 @@ const genericPerks = [
     name: "Whispers",
     role: "Killer",
     src: "images/perks/iconperks_whispers.png",
-    description: `While within ${tiers(28, 26, 24)}m of a Survivor, you randomly hear whispers.<br><br>While more than ${tiers(28, 26, 24)}m away from a Survivor, gain <b>5</b>% ${colorC("Haste")}.`,
+    description: `While within ${tiers(28, 26, 24)}m of a Survivor, you randomly hear whispers.<br><br>While more than ${tiers(28, 26, 24)}m away from a Survivor, gain <b>7</b>% ${colorC("Haste")}.`,
     quote: `"It's unclear as to the motivations of The Fog, but it is undeniable that it often takes the beast's side."-Notebook`,
   },
   {

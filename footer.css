@@ -1,0 +1,101 @@
+/* -------------------------------------------------------------------------- */
+/*                                   Footer                                   */
+/* -------------------------------------------------------------------------- */
+
+.icons-container,
+.perks-wrap {
+  margin-bottom: 64px;
+}
+
+.site-footer {
+  align-self: stretch;
+  margin: auto -20px -90px;
+  padding: 40px 32px 120px;
+  color: #9aa0a8;
+  background: #101010;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.site-footer-inner {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 40px 48px;
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.footer-title {
+  font-family: "Barlow Semi Condensed", sans-serif;
+  font-size: 36px;
+  font-weight: 700;
+  line-height: 1;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+  color: #f1f3f6;
+}
+
+.footer-tagline,
+.footer-label {
+  font-family:
+    ui-monospace, "SFMono-Regular", Consolas, "Liberation Mono", monospace;
+  font-size: 12px;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: #7f8791;
+}
+
+.footer-tagline {
+  margin-top: 10px;
+}
+
+.footer-label {
+  margin-bottom: 6px;
+}
+
+.footer-business {
+  font-family:
+    ui-monospace, "SFMono-Regular", Consolas, "Liberation Mono", monospace;
+  font-size: 14px;
+  color: #eceff3;
+  overflow-wrap: anywhere;
+}
+
+.footer-legal p {
+  margin: 0 0 12px;
+  font-size: 13px;
+  line-height: 1.65;
+}
+
+.footer-legal p:last-child {
+  margin-bottom: 0;
+}
+
+.site-footer a {
+  text-decoration: underline;
+  text-decoration-color: rgba(255, 255, 255, 0.3);
+  text-underline-offset: 3px;
+  transition:
+    color 0.2s ease,
+    text-decoration-color 0.2s ease;
+}
+
+.footer-legal a {
+  color: #c3c8cf;
+}
+
+.site-footer a:hover {
+  color: #f5c542;
+  text-decoration-color: #f5c542;
+}
+
+/* ------------------------------ small screens ----------------------------- */
+
+@media (max-width: 900px) {
+  .site-footer-inner {
+    grid-template-columns: 1fr;
+  }
+
+  .site-footer {
+    padding-bottom: 170px;
+  }
+}
