@@ -51,12 +51,6 @@
 
   /* --------------------------------- snow --------------------------------- */
 
-  // Snow is drawn on a <canvas> (one element) instead of dozens of animated
-  // elements, which keeps hovering and scrolling cheap.
-  //
-  // createSnow(canvas, { count, size: [min, max], speed: [min, max],
-  //                      width, height, fullscreen })  ->  { start(), stop() }
-
   function createSnow(canvas, options) {
     const FPS = 30;
     const ctx = canvas.getContext("2d");
